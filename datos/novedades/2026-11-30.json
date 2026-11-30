@@ -1,0 +1,80 @@
+{
+ "fecha": "2026-11-30",
+ "generado": "2026-11-30T20:29:12-03:00",
+ "linea_base": false,
+ "anios": [
+  2026
+ ],
+ "altas": [
+  {
+   "expediente": "366/26",
+   "tipo": "DC",
+   "origen": "PE",
+   "extracto": "JEFATURA DE GABINETE: REMITE MENSAJE Nº 318/26 QUE COMUNICA EL DICTADO DEL DECRETO Nº 1433/26, POR EL CUAL SE CONVOCA A SESIONES EXTRAORDINARIAS AL H. CONGRESO DE LA NACION, DESDE EL 1° Y HASTA EL 31 DE DICIEMBRE DE 2026.",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/366.26/PE/DC",
+    "fecha_mesa": "2026-11-30",
+    "dae": "94/2026",
+    "dae_tipo": "NORMAL",
+    "autores": [],
+    "autores_id": [],
+    "comisiones": [],
+    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/501380/downloadPdf"
+   }
+  },
+  {
+   "expediente": "23/26",
+   "tipo": "PL",
+   "origen": "CD",
+   "extracto": "PROYECTO DE LEY EN REVISION DE PRESUPUESTO GENERAL DE LA ADMINISTRACION NACIONAL PARA EL EJERCICIO FISCAL DEL AÑO 2027.",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/23.26/CD/PL",
+    "fecha_mesa": "2026-11-27",
+    "dae": "Sin asignar",
+    "dae_tipo": null,
+    "autores": [],
+    "autores_id": [],
+    "comisiones": [
+     {
+      "comision": "DE PRESUPUESTO Y HACIENDA",
+      "orden": "1",
+      "ingreso": "30-11-2026"
+     }
+    ],
+    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/501433/downloadPdf"
+   }
+  },
+  {
+   "expediente": "22/26",
+   "tipo": "PL",
+   "origen": "CD",
+   "extracto": "PROYECTO DE LEY EN REVISION QUE MODIFICA EL ART. 2 DE SU SIMILAR 24.467 -PEQUEÑAS Y MEDIANAS EMPRESAS-, QUE PERMITE QUE LAS COOPERATIVAS REGULADAS POR LA LEY 20.337 ACCEDAN AL CERTIFICADO MIPYME.",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/22.26/CD/PL",
+    "fecha_mesa": "2026-11-26",
+    "dae": "Sin asignar",
+    "dae_tipo": null,
+    "autores": [],
+    "autores_id": [],
+    "comisiones": [
+     {
+      "comision": "DE ECONOMÍAS REGIONALES, ECONOMÍA SOCIAL, MICRO, PEQUEÑA Y MEDIANA EMPRESA",
+      "orden": "1",
+      "ingreso": "30-11-2026"
+     }
+    ],
+    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/501432/downloadPdf"
+   }
+  }
+ ],
+ "reingresos": [],
+ "bajas": [],
+ "correcciones": [],
+ "absorbidos": 0,
+ "anios_nuevos": [],
+ "total_antes": 3034,
+ "total_ahora": 3037
+}

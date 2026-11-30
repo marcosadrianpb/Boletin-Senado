@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-11-27T16:32:47-03:00",
+ "actualizado": "2026-11-30T20:29:12-03:00",
  "anios": [
   2026
  ],
- "corridas": 77,
+ "corridas": 78,
  "creado": "2026-08-19T21:04:42-03:00",
  "expedientes": {
   "1/26|CD": {
@@ -14201,16 +14201,6 @@
    "anio": 2026,
    "expediente": "2053/26",
    "extracto": "COMISION PARLAMENTARIA MIXTA REVISORA DE CUENTAS: COMUNICA QUE NO HA PODIDO EXPEDIRSE DENTRO DEL PLAZO FIJADO POR EL ART. 5° DE LA LEY 23.847, CON RESPECTO A LA CUENTA DE INVERSION CORRESPONDIENTE AL EJERCICIO 2024.",
-   "ficha": {
-    "autores": [],
-    "autores_id": [],
-    "comisiones": [],
-    "dae": "Sin asignar",
-    "dae_tipo": null,
-    "fecha_mesa": "2026-11-26",
-    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/501357/downloadPdf",
-    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2053.26/S/CC"
-   },
    "origen": "S",
    "tipo": "CC",
    "vigente": true,
@@ -14221,26 +14211,6 @@
    "anio": 2026,
    "expediente": "2059/26",
    "extracto": "COTO: PLANTEA CUESTIÓN DE PRIVILEGIO.",
-   "ficha": {
-    "autores": [
-     "Coto , Agustín Pedro"
-    ],
-    "autores_id": [
-     "595"
-    ],
-    "comisiones": [
-     {
-      "comision": "DE ASUNTOS CONSTITUCIONALES",
-      "ingreso": "27-11-2026",
-      "orden": "1"
-     }
-    ],
-    "dae": "Sin asignar",
-    "dae_tipo": null,
-    "fecha_mesa": "2026-11-26",
-    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/501361/downloadPdf",
-    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2059.26/S/CO"
-   },
    "origen": "S",
    "tipo": "CO",
    "vigente": true,
@@ -14281,26 +14251,6 @@
    "anio": 2026,
    "expediente": "2060/26",
    "extracto": "BAHL: PLANTEA CUESTION DE PRIVILEGIO.",
-   "ficha": {
-    "autores": [
-     "Bahl , Adán Humberto"
-    ],
-    "autores_id": [
-     "584"
-    ],
-    "comisiones": [
-     {
-      "comision": "DE ASUNTOS CONSTITUCIONALES",
-      "ingreso": "27-11-2026",
-      "orden": "1"
-     }
-    ],
-    "dae": "Sin asignar",
-    "dae_tipo": null,
-    "fecha_mesa": "2026-11-27",
-    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/501362/downloadPdf",
-    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2060.26/S/CO"
-   },
    "origen": "S",
    "tipo": "CO",
    "vigente": true,
@@ -14746,6 +14696,32 @@
    "vigente": true,
    "visto": "2026-08-19"
   },
+  "22/26|CD": {
+   "actualizado": "2026-11-30",
+   "anio": 2026,
+   "expediente": "22/26",
+   "extracto": "PROYECTO DE LEY EN REVISION QUE MODIFICA EL ART. 2 DE SU SIMILAR 24.467 -PEQUEÑAS Y MEDIANAS EMPRESAS-, QUE PERMITE QUE LAS COOPERATIVAS REGULADAS POR LA LEY 20.337 ACCEDAN AL CERTIFICADO MIPYME.",
+   "ficha": {
+    "autores": [],
+    "autores_id": [],
+    "comisiones": [
+     {
+      "comision": "DE ECONOMÍAS REGIONALES, ECONOMÍA SOCIAL, MICRO, PEQUEÑA Y MEDIANA EMPRESA",
+      "ingreso": "30-11-2026",
+      "orden": "1"
+     }
+    ],
+    "dae": "Sin asignar",
+    "dae_tipo": null,
+    "fecha_mesa": "2026-11-26",
+    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/501432/downloadPdf",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/22.26/CD/PL"
+   },
+   "origen": "CD",
+   "tipo": "PL",
+   "vigente": true,
+   "visto": "2026-11-30"
+  },
   "22/26|OV": {
    "actualizado": "2026-08-19",
    "anio": 2026,
@@ -15085,6 +15061,32 @@
    "tipo": "PD",
    "vigente": true,
    "visto": "2026-08-19"
+  },
+  "23/26|CD": {
+   "actualizado": "2026-11-30",
+   "anio": 2026,
+   "expediente": "23/26",
+   "extracto": "PROYECTO DE LEY EN REVISION DE PRESUPUESTO GENERAL DE LA ADMINISTRACION NACIONAL PARA EL EJERCICIO FISCAL DEL AÑO 2027.",
+   "ficha": {
+    "autores": [],
+    "autores_id": [],
+    "comisiones": [
+     {
+      "comision": "DE PRESUPUESTO Y HACIENDA",
+      "ingreso": "30-11-2026",
+      "orden": "1"
+     }
+    ],
+    "dae": "Sin asignar",
+    "dae_tipo": null,
+    "fecha_mesa": "2026-11-27",
+    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/501433/downloadPdf",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/23.26/CD/PL"
+   },
+   "origen": "CD",
+   "tipo": "PL",
+   "vigente": true,
+   "visto": "2026-11-30"
   },
   "23/26|OV": {
    "actualizado": "2026-08-19",
@@ -19785,6 +19787,26 @@
    "tipo": "CV",
    "vigente": true,
    "visto": "2026-08-25"
+  },
+  "366/26|PE": {
+   "actualizado": "2026-11-30",
+   "anio": 2026,
+   "expediente": "366/26",
+   "extracto": "JEFATURA DE GABINETE: REMITE MENSAJE Nº 318/26 QUE COMUNICA EL DICTADO DEL DECRETO Nº 1433/26, POR EL CUAL SE CONVOCA A SESIONES EXTRAORDINARIAS AL H. CONGRESO DE LA NACION, DESDE EL 1° Y HASTA EL 31 DE DICIEMBRE DE 2026.",
+   "ficha": {
+    "autores": [],
+    "autores_id": [],
+    "comisiones": [],
+    "dae": "94/2026",
+    "dae_tipo": "NORMAL",
+    "fecha_mesa": "2026-11-30",
+    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/501380/downloadPdf",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/366.26/PE/DC"
+   },
+   "origen": "PE",
+   "tipo": "DC",
+   "vigente": true,
+   "visto": "2026-11-30"
   },
   "366/26|S": {
    "actualizado": "2026-08-19",
