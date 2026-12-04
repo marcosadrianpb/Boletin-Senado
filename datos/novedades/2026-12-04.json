@@ -1,0 +1,125 @@
+{
+ "fecha": "2026-12-04",
+ "generado": "2026-12-04T16:16:40-03:00",
+ "linea_base": false,
+ "anios": [
+  2026
+ ],
+ "altas": [
+  {
+   "expediente": "369/26",
+   "tipo": "DC",
+   "origen": "PE",
+   "extracto": "JEFATURA DE GABINETE: REMITE MENSAJE Nº 50/26 QUE COMUNICA EL DICTADO DEL DECRETO DE NECESIDAD Y URGENCIA Nº 1391/26, QUE MODIFICA EL PRESUPUESTO GENERAL DE LA ADMINISTRACION NACIONAL PARA EL EJERCICIO 2026.",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/369.26/PE/DC",
+    "fecha_mesa": "2026-12-03",
+    "dae": "96/2026",
+    "dae_tipo": "NORMAL",
+    "autores": [],
+    "autores_id": [],
+    "comisiones": [
+     {
+      "comision": "BICAMERAL PERMANENTE DE TRÁMITE LEGISLATIVO (LEY 26.122)",
+      "orden": "1",
+      "ingreso": "03-12-2026"
+     }
+    ],
+    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/501542/downloadPdf"
+   }
+  },
+  {
+   "expediente": "28/26",
+   "tipo": "CD",
+   "origen": "CD",
+   "extracto": "PRESIDENCIA: COMUNICA RESOLUCIÓN POR LA CUAL SE DESIGNA SECRETARIA DE COORDINACIÓN OPERATIVA A LA SEÑORA ANA CAROLINA GAILLARD, A PARTIR DEL 10 DE DICIEMBRE DE 2026 HASTA EL 9 DE DICIEMBRE DE 2027.",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/28.26/CD/CD",
+    "fecha_mesa": "2026-12-02",
+    "dae": "Sin asignar",
+    "dae_tipo": null,
+    "autores": [],
+    "autores_id": [],
+    "comisiones": [],
+    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/501547/downloadPdf"
+   }
+  },
+  {
+   "expediente": "27/26",
+   "tipo": "CD",
+   "origen": "CD",
+   "extracto": "PRESIDENCIA: COMUNICA RESOLUCIÓN POR LA CUAL SE RATIFICA COMO PROSECRETARIA PARLAMENTARIA A LA SEÑORA MERCEDES LILIANA PISCITELLO, A PARTIR DEL 10 DE DICIEMBRE DE 2026 HASTA EL 9 DE DICIEMBRE DE 2027.",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/27.26/CD/CD",
+    "fecha_mesa": "2026-12-02",
+    "dae": "Sin asignar",
+    "dae_tipo": null,
+    "autores": [],
+    "autores_id": [],
+    "comisiones": [],
+    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/501546/downloadPdf"
+   }
+  },
+  {
+   "expediente": "26/26",
+   "tipo": "CD",
+   "origen": "CD",
+   "extracto": "PRESIDENCIA: COMUNICA RESOLUCIÓN POR LA CUAL RATIFICA EN SU CARGO DE SECRETARIA ADMINISTRATIVA A LA SEÑORA LAURA EMILIA ORIOLO DESDE EL 10 DE DICIEMBRE DE 2026 AL 9 DE DICIEMBRE DE 2027",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/26.26/CD/CD",
+    "fecha_mesa": "2026-12-02",
+    "dae": "Sin asignar",
+    "dae_tipo": null,
+    "autores": [],
+    "autores_id": [],
+    "comisiones": [],
+    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/501545/downloadPdf"
+   }
+  },
+  {
+   "expediente": "25/26",
+   "tipo": "CD",
+   "origen": "CD",
+   "extracto": "PRESIDENCIA: COMUNICA RESOLUCIÓN POR LA CUAL RATIFICA EN SU CARGO COMO SECRETARIO PARLAMENTARIO AL SEÑOR ADRIÁN FRANCISCO PAGAN DESDE EL 10 DE DICIEMBRE DE 2026 AL 9 DE DICIEMBRE DE 2027.",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/25.26/CD/CD",
+    "fecha_mesa": "2026-12-02",
+    "dae": "Sin asignar",
+    "dae_tipo": null,
+    "autores": [],
+    "autores_id": [],
+    "comisiones": [],
+    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/501544/downloadPdf"
+   }
+  },
+  {
+   "expediente": "24/26",
+   "tipo": "CD",
+   "origen": "CD",
+   "extracto": "PRESIDENCIA: COMUNICA RESOLUCIÓN POR LA CUAL DESIGNA AUTORIDADES DESDE EL 10 DE DICIEMBRE DE 2026 AL 9 DE DICIEMBRE DE 2027.",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/24.26/CD/CD",
+    "fecha_mesa": "2026-12-02",
+    "dae": "Sin asignar",
+    "dae_tipo": null,
+    "autores": [],
+    "autores_id": [],
+    "comisiones": [],
+    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/501543/downloadPdf"
+   }
+  }
+ ],
+ "reingresos": [],
+ "bajas": [],
+ "correcciones": [],
+ "absorbidos": 0,
+ "anios_nuevos": [],
+ "total_antes": 3051,
+ "total_ahora": 3057
+}

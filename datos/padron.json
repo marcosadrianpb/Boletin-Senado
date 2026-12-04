@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-03T09:44:19-03:00",
+ "actualizado": "2026-12-04T16:16:40-03:00",
  "anios": [
   2026
  ],
- "corridas": 80,
+ "corridas": 81,
  "creado": "2026-08-19T21:04:42-03:00",
  "expedientes": {
   "1/26|CD": {
@@ -15396,6 +15396,26 @@
    "vigente": true,
    "visto": "2026-08-19"
   },
+  "24/26|CD": {
+   "actualizado": "2026-12-04",
+   "anio": 2026,
+   "expediente": "24/26",
+   "extracto": "PRESIDENCIA: COMUNICA RESOLUCIÓN POR LA CUAL DESIGNA AUTORIDADES DESDE EL 10 DE DICIEMBRE DE 2026 AL 9 DE DICIEMBRE DE 2027.",
+   "ficha": {
+    "autores": [],
+    "autores_id": [],
+    "comisiones": [],
+    "dae": "Sin asignar",
+    "dae_tipo": null,
+    "fecha_mesa": "2026-12-02",
+    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/501543/downloadPdf",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/24.26/CD/CD"
+   },
+   "origen": "CD",
+   "tipo": "CD",
+   "vigente": true,
+   "visto": "2026-12-04"
+  },
   "24/26|OV": {
    "actualizado": "2026-08-19",
    "anio": 2026,
@@ -15735,6 +15755,26 @@
    "tipo": "PD",
    "vigente": true,
    "visto": "2026-08-19"
+  },
+  "25/26|CD": {
+   "actualizado": "2026-12-04",
+   "anio": 2026,
+   "expediente": "25/26",
+   "extracto": "PRESIDENCIA: COMUNICA RESOLUCIÓN POR LA CUAL RATIFICA EN SU CARGO COMO SECRETARIO PARLAMENTARIO AL SEÑOR ADRIÁN FRANCISCO PAGAN DESDE EL 10 DE DICIEMBRE DE 2026 AL 9 DE DICIEMBRE DE 2027.",
+   "ficha": {
+    "autores": [],
+    "autores_id": [],
+    "comisiones": [],
+    "dae": "Sin asignar",
+    "dae_tipo": null,
+    "fecha_mesa": "2026-12-02",
+    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/501544/downloadPdf",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/25.26/CD/CD"
+   },
+   "origen": "CD",
+   "tipo": "CD",
+   "vigente": true,
+   "visto": "2026-12-04"
   },
   "25/26|OV": {
    "actualizado": "2026-08-19",
@@ -16076,6 +16116,26 @@
    "vigente": true,
    "visto": "2026-08-19"
   },
+  "26/26|CD": {
+   "actualizado": "2026-12-04",
+   "anio": 2026,
+   "expediente": "26/26",
+   "extracto": "PRESIDENCIA: COMUNICA RESOLUCIÓN POR LA CUAL RATIFICA EN SU CARGO DE SECRETARIA ADMINISTRATIVA A LA SEÑORA LAURA EMILIA ORIOLO DESDE EL 10 DE DICIEMBRE DE 2026 AL 9 DE DICIEMBRE DE 2027",
+   "ficha": {
+    "autores": [],
+    "autores_id": [],
+    "comisiones": [],
+    "dae": "Sin asignar",
+    "dae_tipo": null,
+    "fecha_mesa": "2026-12-02",
+    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/501545/downloadPdf",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/26.26/CD/CD"
+   },
+   "origen": "CD",
+   "tipo": "CD",
+   "vigente": true,
+   "visto": "2026-12-04"
+  },
   "26/26|OV": {
    "actualizado": "2026-08-19",
    "anio": 2026,
@@ -16416,6 +16476,26 @@
    "vigente": true,
    "visto": "2026-08-19"
   },
+  "27/26|CD": {
+   "actualizado": "2026-12-04",
+   "anio": 2026,
+   "expediente": "27/26",
+   "extracto": "PRESIDENCIA: COMUNICA RESOLUCIÓN POR LA CUAL SE RATIFICA COMO PROSECRETARIA PARLAMENTARIA A LA SEÑORA MERCEDES LILIANA PISCITELLO, A PARTIR DEL 10 DE DICIEMBRE DE 2026 HASTA EL 9 DE DICIEMBRE DE 2027.",
+   "ficha": {
+    "autores": [],
+    "autores_id": [],
+    "comisiones": [],
+    "dae": "Sin asignar",
+    "dae_tipo": null,
+    "fecha_mesa": "2026-12-02",
+    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/501546/downloadPdf",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/27.26/CD/CD"
+   },
+   "origen": "CD",
+   "tipo": "CD",
+   "vigente": true,
+   "visto": "2026-12-04"
+  },
   "27/26|OV": {
    "actualizado": "2026-08-19",
    "anio": 2026,
@@ -16755,6 +16835,26 @@
    "tipo": "PL",
    "vigente": true,
    "visto": "2026-08-19"
+  },
+  "28/26|CD": {
+   "actualizado": "2026-12-04",
+   "anio": 2026,
+   "expediente": "28/26",
+   "extracto": "PRESIDENCIA: COMUNICA RESOLUCIÓN POR LA CUAL SE DESIGNA SECRETARIA DE COORDINACIÓN OPERATIVA A LA SEÑORA ANA CAROLINA GAILLARD, A PARTIR DEL 10 DE DICIEMBRE DE 2026 HASTA EL 9 DE DICIEMBRE DE 2027.",
+   "ficha": {
+    "autores": [],
+    "autores_id": [],
+    "comisiones": [],
+    "dae": "Sin asignar",
+    "dae_tipo": null,
+    "fecha_mesa": "2026-12-02",
+    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/501547/downloadPdf",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/28.26/CD/CD"
+   },
+   "origen": "CD",
+   "tipo": "CD",
+   "vigente": true,
+   "visto": "2026-12-04"
   },
   "28/26|OV": {
    "actualizado": "2026-08-19",
@@ -19791,22 +19891,6 @@
    "anio": 2026,
    "expediente": "367/26",
    "extracto": "MENSAJE N° 319/26 Y PROYECTO DE LEY DE FORTALECIMIENTO DE LA ALIANZA ESTRATÉGICA REPUBLICA ARGENTINA- ESTADOS UNIDOS.",
-   "ficha": {
-    "autores": [],
-    "autores_id": [],
-    "comisiones": [
-     {
-      "comision": "DE RELACIONES EXTERIORES Y CULTO",
-      "ingreso": "02-12-2026",
-      "orden": "1"
-     }
-    ],
-    "dae": "Sin asignar",
-    "dae_tipo": null,
-    "fecha_mesa": "2026-12-01",
-    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/501485/downloadPdf",
-    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/367.26/PE/PL"
-   },
    "origen": "PE",
    "tipo": "PL",
    "vigente": true,
@@ -19837,16 +19921,6 @@
    "anio": 2026,
    "expediente": "368/26",
    "extracto": "JEFATURA DE GABINETE: REMITE MENSAJE Nº 320/26 QUE COMUNICA EL DICTADO DEL DECRETO Nº 1442/26, POR EL CUAL SE AMPLIA EL TEMARIO DE SESIONES EXTRAORDINARIAS.",
-   "ficha": {
-    "autores": [],
-    "autores_id": [],
-    "comisiones": [],
-    "dae": "Sin asignar",
-    "dae_tipo": null,
-    "fecha_mesa": "2026-12-03",
-    "texto_pdf": null,
-    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/368.26/PE/DC"
-   },
    "origen": "PE",
    "tipo": "DC",
    "vigente": true,
@@ -19871,6 +19945,32 @@
    "tipo": "CV",
    "vigente": true,
    "visto": "2026-08-25"
+  },
+  "369/26|PE": {
+   "actualizado": "2026-12-04",
+   "anio": 2026,
+   "expediente": "369/26",
+   "extracto": "JEFATURA DE GABINETE: REMITE MENSAJE Nº 50/26 QUE COMUNICA EL DICTADO DEL DECRETO DE NECESIDAD Y URGENCIA Nº 1391/26, QUE MODIFICA EL PRESUPUESTO GENERAL DE LA ADMINISTRACION NACIONAL PARA EL EJERCICIO 2026.",
+   "ficha": {
+    "autores": [],
+    "autores_id": [],
+    "comisiones": [
+     {
+      "comision": "BICAMERAL PERMANENTE DE TRÁMITE LEGISLATIVO (LEY 26.122)",
+      "ingreso": "03-12-2026",
+      "orden": "1"
+     }
+    ],
+    "dae": "96/2026",
+    "dae_tipo": "NORMAL",
+    "fecha_mesa": "2026-12-03",
+    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/501542/downloadPdf",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/369.26/PE/DC"
+   },
+   "origen": "PE",
+   "tipo": "DC",
+   "vigente": true,
+   "visto": "2026-12-04"
   },
   "369/26|S": {
    "actualizado": "2026-08-19",
