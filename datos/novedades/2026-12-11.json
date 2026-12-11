@@ -1,0 +1,51 @@
+{
+ "fecha": "2026-12-11",
+ "generado": "2026-12-11T00:39:26-03:00",
+ "linea_base": false,
+ "anios": [
+  2026
+ ],
+ "altas": [
+  {
+   "expediente": "370/26",
+   "tipo": "MD",
+   "origen": "PE",
+   "extracto": "JEFATURA DE GABINETE: REMITE COPIA DEL MENSAJE N° 322/26 Y PROYECTO DE LEY, INGRESADO POR LA H. CAMARA DE DIPUTADOS, DE COMPETITIVIDAD FINANCIERA.",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/370.26/PE/MD",
+    "fecha_mesa": "2026-12-09",
+    "dae": "Sin asignar",
+    "dae_tipo": null,
+    "autores": [],
+    "autores_id": [],
+    "comisiones": [],
+    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/501600/downloadPdf"
+   }
+  },
+  {
+   "expediente": "29/26",
+   "tipo": "CD",
+   "origen": "CD",
+   "extracto": "SECRETARIA PARLAMENTARIA: COMUNICA RESOLUCION, POR LA CUAL DESIGNA A LOS DIPUTADOS NACIONALES JUAN FERNANDO BRÜGGE COMO MIEMBRO TITULAR Y A LA DIPUTADA MARIA FLORENCIA DE SENSI COMO MIEMBRO SUPLENTE DEL CONSEJO DE LA MAGISTRATURA DEL PODER JUDICIAL DE LA NACION.",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/29.26/CD/CD",
+    "fecha_mesa": "2026-12-09",
+    "dae": "Sin asignar",
+    "dae_tipo": null,
+    "autores": [],
+    "autores_id": [],
+    "comisiones": [],
+    "texto_pdf": null
+   }
+  }
+ ],
+ "reingresos": [],
+ "bajas": [],
+ "correcciones": [],
+ "absorbidos": 0,
+ "anios_nuevos": [],
+ "total_antes": 3057,
+ "total_ahora": 3059
+}
