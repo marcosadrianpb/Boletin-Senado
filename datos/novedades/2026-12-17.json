@@ -1,0 +1,136 @@
+{
+ "fecha": "2026-12-17",
+ "generado": "2026-12-17T13:45:13-03:00",
+ "linea_base": false,
+ "anios": [
+  2026
+ ],
+ "altas": [
+  {
+   "expediente": "587/26",
+   "tipo": "CV",
+   "origen": "OV",
+   "extracto": "ENTE NACIONAL REGULADOR DE LA ELECTRICIDAD (ENRE): ELEVA INFORME ANUAL REFERIDO A LA PRODUCCIÓN Y TRANSPORTE DE ENERGÍA ELECTRICA EN TODO EL PAÍS Y AL SEGMENTO DE DISTRIBUCIÓN EN LAS AREAS CONCESIONADAS A EDENOR S.A., EDESUR S.A. PERIODO COMPRENDIDO ENTRE EL 01/01/25 Y EL 31/12/25; SEGÚN LO DIS",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/587.26/OV/CV",
+    "fecha_mesa": "2026-12-11",
+    "dae": "Sin asignar",
+    "dae_tipo": null,
+    "autores": [],
+    "autores_id": [],
+    "comisiones": [],
+    "texto_pdf": null
+   }
+  },
+  {
+   "expediente": "586/26",
+   "tipo": "CV",
+   "origen": "OV",
+   "extracto": "CONCEJO DELIBERANTE DE ADOLFO ALSINA, PROV. DE BUENOS AIRES: SOLICITA EL TRATAMIENTO AL PROYECTO DE LEY QUE INCORPORA LOS ARTÍCULOS 150 BIS Y 184 BIS AL CÓDIGO PENAL.",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/586.26/OV/CV",
+    "fecha_mesa": "2026-12-04",
+    "dae": "Sin asignar",
+    "dae_tipo": null,
+    "autores": [],
+    "autores_id": [],
+    "comisiones": [],
+    "texto_pdf": null
+   }
+  },
+  {
+   "expediente": "585/26",
+   "tipo": "CV",
+   "origen": "OV",
+   "extracto": "CONCEJO DELIBERANTE DE SAN FERNANDO, PROV. DE BS.AS.: APOYA EL PEDIDO DEL INTENDENTE MUNICIPAL LIC. JUAN F. ANDREOTTI, SOBRE LA LICITACIÓN CONSUMADA DE LA HIDROVIA PARANÁ-PARAGUAY.",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/585.26/OV/CV",
+    "fecha_mesa": "2026-12-02",
+    "dae": "Sin asignar",
+    "dae_tipo": null,
+    "autores": [],
+    "autores_id": [],
+    "comisiones": [],
+    "texto_pdf": null
+   }
+  },
+  {
+   "expediente": "584/26",
+   "tipo": "CV",
+   "origen": "OV",
+   "extracto": "CONCEJO DELIBERANTE DE SAN ANTONIO DE ARECO, PROV. DE BS. AS.: EXPRESA BENEPLÁCITO Y APOYA EL PROYECTO DE LEY DE PREVENCIÓN DE LA LUDOPATÍA Y DE LOS JUEGOS DE AZAR Y DE APUESTAS EN LÍNEA.",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/584.26/OV/CV",
+    "fecha_mesa": "2026-12-01",
+    "dae": "Sin asignar",
+    "dae_tipo": null,
+    "autores": [],
+    "autores_id": [],
+    "comisiones": [],
+    "texto_pdf": null
+   }
+  },
+  {
+   "expediente": "583/26",
+   "tipo": "CV",
+   "origen": "OV",
+   "extracto": "CONCEJO DELIBERANTE DE LINCOLN, PROV. DE BUENOS AIRES: RECHAZA TODA INICIATIVA DE REFORMA PREVISIONAL QUE IMPLIQUE LA PÉRDIDA DE DERECHOS ADQUIRIDOS POR LOS TRABAJADORES DOCENTES Y ESTATALES DE LA PROV. DE BUENOS AIRES.",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/583.26/OV/CV",
+    "fecha_mesa": "2026-12-01",
+    "dae": "Sin asignar",
+    "dae_tipo": null,
+    "autores": [],
+    "autores_id": [],
+    "comisiones": [],
+    "texto_pdf": null
+   }
+  },
+  {
+   "expediente": "42/26",
+   "tipo": "PP",
+   "origen": "P",
+   "extracto": "CHECCHI NILO: SOLICITA LA CONSTITUCIÓN DE UNA COMISIÓN FEDERAL DE ESTUDIO PARA EVALUAR LA CREACIÓN DE UN FONDO SOBERANO ARGENTINO Y UN NUEVO SISTEMA MONETARIO CON REFERENCIA DÓLAR-EURO, EN EL MARCO DE LA INICIATIVA ARGENTINA 2050.",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/42.26/P/PP",
+    "fecha_mesa": "2026-12-14",
+    "dae": "Sin asignar",
+    "dae_tipo": null,
+    "autores": [],
+    "autores_id": [],
+    "comisiones": [],
+    "texto_pdf": null
+   }
+  },
+  {
+   "expediente": "41/26",
+   "tipo": "PP",
+   "origen": "P",
+   "extracto": "DIEGO QUIROGA: EN SU CARÁCTER DE SECRETARIO GRAL. DE LA ASOCIACIÓN DEL PERSONAL DE LOS HIPÓDROMOS, AGENCIAS, APUESTAS Y AFINES DE LA REPÚBLICA ARGENTINA (APHARA) EXPRESA PREOCUPACIÓN POR EL AVANCE DE LAS APUESTAS ILEGALES Y SOLICITA COMBATIR EL JUEGO CLANDESTINO.",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/41.26/P/PP",
+    "fecha_mesa": "2026-12-04",
+    "dae": "Sin asignar",
+    "dae_tipo": null,
+    "autores": [],
+    "autores_id": [],
+    "comisiones": [],
+    "texto_pdf": null
+   }
+  }
+ ],
+ "reingresos": [],
+ "bajas": [],
+ "correcciones": [],
+ "absorbidos": 0,
+ "anios_nuevos": [],
+ "total_antes": 3128,
+ "total_ahora": 3135
+}
