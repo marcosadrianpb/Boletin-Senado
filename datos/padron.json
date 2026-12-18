@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-17T13:45:13-03:00",
+ "actualizado": "2026-12-18T13:24:18-03:00",
  "anios": [
   2026
  ],
- "corridas": 89,
+ "corridas": 90,
  "creado": "2026-08-19T21:04:42-03:00",
  "expedientes": {
   "1/26|CD": {
@@ -15226,6 +15226,106 @@
    "vigente": true,
    "visto": "2026-08-19"
   },
+  "2140/26|S": {
+   "actualizado": "2026-12-18",
+   "anio": 2026,
+   "expediente": "2140/26",
+   "extracto": "SENADO DE LA NACION: PROYECTO DE LEY QUE APRUEBA EL TRATADO DE BUDAPEST SOBRE EL RECONOCIMIENTO INTERNACIONAL DEL DEPÓSITO DE MICROORGANISMOS A LOS FINES DEL PROCEDIMIENTO EN MATERIA DE PATENTES, ADOPTADO EN BUDAPEST -HUNGRÍA- EL 28 DE ABRIL DE 1977 Y ENMENDADO EL 26 DE SEPTIEMBRE DE 1980.",
+   "ficha": {
+    "autores": [],
+    "autores_id": [],
+    "comisiones": [],
+    "dae": "Sin asignar",
+    "dae_tipo": null,
+    "fecha_mesa": "2026-12-18",
+    "texto_pdf": null,
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2140.26/S/PL"
+   },
+   "origen": "S",
+   "tipo": "PL",
+   "vigente": true,
+   "visto": "2026-12-18"
+  },
+  "2141/26|S": {
+   "actualizado": "2026-12-18",
+   "anio": 2026,
+   "expediente": "2141/26",
+   "extracto": "SENADO DE LA NACION: PROYECTO DE LEY QUE APRUEBA EL TRATADO DE SINGAPUR SOBRE EL DERECHO DE MARCAS, ADOPTADO EN SINGAPUR - REPÚBLICA DE SINGAPUR- EL 27 DE MARZO DE 2006.",
+   "ficha": {
+    "autores": [],
+    "autores_id": [],
+    "comisiones": [],
+    "dae": "Sin asignar",
+    "dae_tipo": null,
+    "fecha_mesa": "2026-12-18",
+    "texto_pdf": null,
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2141.26/S/PL"
+   },
+   "origen": "S",
+   "tipo": "PL",
+   "vigente": true,
+   "visto": "2026-12-18"
+  },
+  "2142/26|S": {
+   "actualizado": "2026-12-18",
+   "anio": 2026,
+   "expediente": "2142/26",
+   "extracto": "SENADO DE LA NACION: PROYECTO DE LEY QUE APRUEBA EL PROTOCOLO CONCERNIENTE AL ARREGLO DE MADRID RELATIVO AL REGISTRO INTERNACIONAL DE MARCAS, ADOPTADO EN MADRID -REINO DE ESPAÑA- EL 27 DE JUNIO DE 1989 Y MODIFICADO EL 3 DE OCTUBRE DE 2006 Y EL 12 DE NOVIEMBRE DE 2007.",
+   "ficha": {
+    "autores": [],
+    "autores_id": [],
+    "comisiones": [],
+    "dae": "Sin asignar",
+    "dae_tipo": null,
+    "fecha_mesa": "2026-12-18",
+    "texto_pdf": null,
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2142.26/S/PL"
+   },
+   "origen": "S",
+   "tipo": "PL",
+   "vigente": true,
+   "visto": "2026-12-18"
+  },
+  "2143/26|S": {
+   "actualizado": "2026-12-18",
+   "anio": 2026,
+   "expediente": "2143/26",
+   "extracto": "SENADO DE LA NACION: PROYECTO DE LEY QUE APRUEBA EL CONVENIO SOBRE LA DISTRIBUCIÓN DE SEÑALES PORTADORAS DE PROGRAMAS TRANSMITIDAS POR SATÉLITE, ADOPTADO EN BRUSELAS -REINO DE BÉLGICA- EL 21 DE MAYO DE 1974",
+   "ficha": {
+    "autores": [],
+    "autores_id": [],
+    "comisiones": [],
+    "dae": "Sin asignar",
+    "dae_tipo": null,
+    "fecha_mesa": "2026-12-18",
+    "texto_pdf": null,
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2143.26/S/PL"
+   },
+   "origen": "S",
+   "tipo": "PL",
+   "vigente": true,
+   "visto": "2026-12-18"
+  },
+  "2144/26|S": {
+   "actualizado": "2026-12-18",
+   "anio": 2026,
+   "expediente": "2144/26",
+   "extracto": "SENADO DE LA NACION: PROYECTO DE LEY QUE APRUEBA EL ACTA DE GINEBRA DEL ARREGLO DE LA HAYA RELATIVO AL REGISTRO INTERNACIONAL DE DIBUJOS Y MODELOS INDUSTRIALES, ADOPTADA EN LA CIUDAD DE GINEBRA -CONFEDERACIÓN SUIZA- EL 2 DE JULIO DE 1999.",
+   "ficha": {
+    "autores": [],
+    "autores_id": [],
+    "comisiones": [],
+    "dae": "Sin asignar",
+    "dae_tipo": null,
+    "fecha_mesa": "2026-12-18",
+    "texto_pdf": null,
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2144.26/S/PL"
+   },
+   "origen": "S",
+   "tipo": "PL",
+   "vigente": true,
+   "visto": "2026-12-18"
+  },
   "215/26|OV": {
    "actualizado": "2026-08-19",
    "anio": 2026,
@@ -21651,16 +21751,6 @@
    "anio": 2026,
    "expediente": "41/26",
    "extracto": "DIEGO QUIROGA: EN SU CARÁCTER DE SECRETARIO GRAL. DE LA ASOCIACIÓN DEL PERSONAL DE LOS HIPÓDROMOS, AGENCIAS, APUESTAS Y AFINES DE LA REPÚBLICA ARGENTINA (APHARA) EXPRESA PREOCUPACIÓN POR EL AVANCE DE LAS APUESTAS ILEGALES Y SOLICITA COMBATIR EL JUEGO CLANDESTINO.",
-   "ficha": {
-    "autores": [],
-    "autores_id": [],
-    "comisiones": [],
-    "dae": "Sin asignar",
-    "dae_tipo": null,
-    "fecha_mesa": "2026-12-04",
-    "texto_pdf": null,
-    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/41.26/P/PP"
-   },
    "origen": "P",
    "tipo": "PP",
    "vigente": true,
@@ -21901,16 +21991,6 @@
    "anio": 2026,
    "expediente": "42/26",
    "extracto": "CHECCHI NILO: SOLICITA LA CONSTITUCIÓN DE UNA COMISIÓN FEDERAL DE ESTUDIO PARA EVALUAR LA CREACIÓN DE UN FONDO SOBERANO ARGENTINO Y UN NUEVO SISTEMA MONETARIO CON REFERENCIA DÓLAR-EURO, EN EL MARCO DE LA INICIATIVA ARGENTINA 2050.",
-   "ficha": {
-    "autores": [],
-    "autores_id": [],
-    "comisiones": [],
-    "dae": "Sin asignar",
-    "dae_tipo": null,
-    "fecha_mesa": "2026-12-14",
-    "texto_pdf": null,
-    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/42.26/P/PP"
-   },
    "origen": "P",
    "tipo": "PP",
    "vigente": true,
@@ -25731,16 +25811,6 @@
    "anio": 2026,
    "expediente": "583/26",
    "extracto": "CONCEJO DELIBERANTE DE LINCOLN, PROV. DE BUENOS AIRES: RECHAZA TODA INICIATIVA DE REFORMA PREVISIONAL QUE IMPLIQUE LA PÉRDIDA DE DERECHOS ADQUIRIDOS POR LOS TRABAJADORES DOCENTES Y ESTATALES DE LA PROV. DE BUENOS AIRES.",
-   "ficha": {
-    "autores": [],
-    "autores_id": [],
-    "comisiones": [],
-    "dae": "Sin asignar",
-    "dae_tipo": null,
-    "fecha_mesa": "2026-12-01",
-    "texto_pdf": null,
-    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/583.26/OV/CV"
-   },
    "origen": "OV",
    "tipo": "CV",
    "vigente": true,
@@ -25761,16 +25831,6 @@
    "anio": 2026,
    "expediente": "584/26",
    "extracto": "CONCEJO DELIBERANTE DE SAN ANTONIO DE ARECO, PROV. DE BS. AS.: EXPRESA BENEPLÁCITO Y APOYA EL PROYECTO DE LEY DE PREVENCIÓN DE LA LUDOPATÍA Y DE LOS JUEGOS DE AZAR Y DE APUESTAS EN LÍNEA.",
-   "ficha": {
-    "autores": [],
-    "autores_id": [],
-    "comisiones": [],
-    "dae": "Sin asignar",
-    "dae_tipo": null,
-    "fecha_mesa": "2026-12-01",
-    "texto_pdf": null,
-    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/584.26/OV/CV"
-   },
    "origen": "OV",
    "tipo": "CV",
    "vigente": true,
@@ -25791,16 +25851,6 @@
    "anio": 2026,
    "expediente": "585/26",
    "extracto": "CONCEJO DELIBERANTE DE SAN FERNANDO, PROV. DE BS.AS.: APOYA EL PEDIDO DEL INTENDENTE MUNICIPAL LIC. JUAN F. ANDREOTTI, SOBRE LA LICITACIÓN CONSUMADA DE LA HIDROVIA PARANÁ-PARAGUAY.",
-   "ficha": {
-    "autores": [],
-    "autores_id": [],
-    "comisiones": [],
-    "dae": "Sin asignar",
-    "dae_tipo": null,
-    "fecha_mesa": "2026-12-02",
-    "texto_pdf": null,
-    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/585.26/OV/CV"
-   },
    "origen": "OV",
    "tipo": "CV",
    "vigente": true,
@@ -25821,16 +25871,6 @@
    "anio": 2026,
    "expediente": "586/26",
    "extracto": "CONCEJO DELIBERANTE DE ADOLFO ALSINA, PROV. DE BUENOS AIRES: SOLICITA EL TRATAMIENTO AL PROYECTO DE LEY QUE INCORPORA LOS ARTÍCULOS 150 BIS Y 184 BIS AL CÓDIGO PENAL.",
-   "ficha": {
-    "autores": [],
-    "autores_id": [],
-    "comisiones": [],
-    "dae": "Sin asignar",
-    "dae_tipo": null,
-    "fecha_mesa": "2026-12-04",
-    "texto_pdf": null,
-    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/586.26/OV/CV"
-   },
    "origen": "OV",
    "tipo": "CV",
    "vigente": true,
@@ -25851,16 +25891,6 @@
    "anio": 2026,
    "expediente": "587/26",
    "extracto": "ENTE NACIONAL REGULADOR DE LA ELECTRICIDAD (ENRE): ELEVA INFORME ANUAL REFERIDO A LA PRODUCCIÓN Y TRANSPORTE DE ENERGÍA ELECTRICA EN TODO EL PAÍS Y AL SEGMENTO DE DISTRIBUCIÓN EN LAS AREAS CONCESIONADAS A EDENOR S.A., EDESUR S.A. PERIODO COMPRENDIDO ENTRE EL 01/01/25 Y EL 31/12/25; SEGÚN LO DIS",
-   "ficha": {
-    "autores": [],
-    "autores_id": [],
-    "comisiones": [],
-    "dae": "Sin asignar",
-    "dae_tipo": null,
-    "fecha_mesa": "2026-12-11",
-    "texto_pdf": null,
-    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/587.26/OV/CV"
-   },
    "origen": "OV",
    "tipo": "CV",
    "vigente": true,

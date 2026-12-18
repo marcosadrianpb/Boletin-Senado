@@ -1,0 +1,102 @@
+{
+ "fecha": "2026-12-18",
+ "generado": "2026-12-18T13:24:18-03:00",
+ "linea_base": false,
+ "anios": [
+  2026
+ ],
+ "altas": [
+  {
+   "expediente": "2144/26",
+   "tipo": "PL",
+   "origen": "S",
+   "extracto": "SENADO DE LA NACION: PROYECTO DE LEY QUE APRUEBA EL ACTA DE GINEBRA DEL ARREGLO DE LA HAYA RELATIVO AL REGISTRO INTERNACIONAL DE DIBUJOS Y MODELOS INDUSTRIALES, ADOPTADA EN LA CIUDAD DE GINEBRA -CONFEDERACIÓN SUIZA- EL 2 DE JULIO DE 1999.",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2144.26/S/PL",
+    "fecha_mesa": "2026-12-18",
+    "dae": "Sin asignar",
+    "dae_tipo": null,
+    "autores": [],
+    "autores_id": [],
+    "comisiones": [],
+    "texto_pdf": null
+   }
+  },
+  {
+   "expediente": "2143/26",
+   "tipo": "PL",
+   "origen": "S",
+   "extracto": "SENADO DE LA NACION: PROYECTO DE LEY QUE APRUEBA EL CONVENIO SOBRE LA DISTRIBUCIÓN DE SEÑALES PORTADORAS DE PROGRAMAS TRANSMITIDAS POR SATÉLITE, ADOPTADO EN BRUSELAS -REINO DE BÉLGICA- EL 21 DE MAYO DE 1974",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2143.26/S/PL",
+    "fecha_mesa": "2026-12-18",
+    "dae": "Sin asignar",
+    "dae_tipo": null,
+    "autores": [],
+    "autores_id": [],
+    "comisiones": [],
+    "texto_pdf": null
+   }
+  },
+  {
+   "expediente": "2142/26",
+   "tipo": "PL",
+   "origen": "S",
+   "extracto": "SENADO DE LA NACION: PROYECTO DE LEY QUE APRUEBA EL PROTOCOLO CONCERNIENTE AL ARREGLO DE MADRID RELATIVO AL REGISTRO INTERNACIONAL DE MARCAS, ADOPTADO EN MADRID -REINO DE ESPAÑA- EL 27 DE JUNIO DE 1989 Y MODIFICADO EL 3 DE OCTUBRE DE 2006 Y EL 12 DE NOVIEMBRE DE 2007.",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2142.26/S/PL",
+    "fecha_mesa": "2026-12-18",
+    "dae": "Sin asignar",
+    "dae_tipo": null,
+    "autores": [],
+    "autores_id": [],
+    "comisiones": [],
+    "texto_pdf": null
+   }
+  },
+  {
+   "expediente": "2141/26",
+   "tipo": "PL",
+   "origen": "S",
+   "extracto": "SENADO DE LA NACION: PROYECTO DE LEY QUE APRUEBA EL TRATADO DE SINGAPUR SOBRE EL DERECHO DE MARCAS, ADOPTADO EN SINGAPUR - REPÚBLICA DE SINGAPUR- EL 27 DE MARZO DE 2006.",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2141.26/S/PL",
+    "fecha_mesa": "2026-12-18",
+    "dae": "Sin asignar",
+    "dae_tipo": null,
+    "autores": [],
+    "autores_id": [],
+    "comisiones": [],
+    "texto_pdf": null
+   }
+  },
+  {
+   "expediente": "2140/26",
+   "tipo": "PL",
+   "origen": "S",
+   "extracto": "SENADO DE LA NACION: PROYECTO DE LEY QUE APRUEBA EL TRATADO DE BUDAPEST SOBRE EL RECONOCIMIENTO INTERNACIONAL DEL DEPÓSITO DE MICROORGANISMOS A LOS FINES DEL PROCEDIMIENTO EN MATERIA DE PATENTES, ADOPTADO EN BUDAPEST -HUNGRÍA- EL 28 DE ABRIL DE 1977 Y ENMENDADO EL 26 DE SEPTIEMBRE DE 1980.",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2140.26/S/PL",
+    "fecha_mesa": "2026-12-18",
+    "dae": "Sin asignar",
+    "dae_tipo": null,
+    "autores": [],
+    "autores_id": [],
+    "comisiones": [],
+    "texto_pdf": null
+   }
+  }
+ ],
+ "reingresos": [],
+ "bajas": [],
+ "correcciones": [],
+ "absorbidos": 0,
+ "anios_nuevos": [],
+ "total_antes": 3135,
+ "total_ahora": 3140
+}
