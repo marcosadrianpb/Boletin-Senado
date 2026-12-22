@@ -1,0 +1,50 @@
+{
+ "fecha": "2026-12-22",
+ "generado": "2026-12-22T14:37:05-03:00",
+ "linea_base": false,
+ "anios": [
+  2026
+ ],
+ "altas": [
+  {
+   "expediente": "30/26",
+   "tipo": "PL",
+   "origen": "CD",
+   "extracto": "PROYECTO DE LEY EN REVISION DE DEFENSA DE LA SOBERANIA NACIONAL.",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/30.26/CD/PL",
+    "fecha_mesa": "2026-12-17",
+    "dae": "Sin asignar",
+    "dae_tipo": null,
+    "autores": [],
+    "autores_id": [],
+    "comisiones": [
+     {
+      "comision": "DE DEFENSA NACIONAL",
+      "orden": "1",
+      "ingreso": "22-12-2026"
+     },
+     {
+      "comision": "DE RELACIONES EXTERIORES Y CULTO",
+      "orden": "2",
+      "ingreso": "22-12-2026"
+     },
+     {
+      "comision": "DE JUSTICIA Y ASUNTOS PENALES",
+      "orden": "3",
+      "ingreso": "22-12-2026"
+     }
+    ],
+    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/502020/downloadPdf"
+   }
+  }
+ ],
+ "reingresos": [],
+ "bajas": [],
+ "correcciones": [],
+ "absorbidos": 0,
+ "anios_nuevos": [],
+ "total_antes": 3157,
+ "total_ahora": 3158
+}
