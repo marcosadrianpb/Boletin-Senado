@@ -1,0 +1,1332 @@
+{
+ "fecha": "2026-12-23",
+ "generado": "2026-12-23T14:29:46-03:00",
+ "linea_base": false,
+ "anios": [
+  2026
+ ],
+ "altas": [
+  {
+   "expediente": "2159/26",
+   "tipo": "PC",
+   "origen": "S",
+   "extracto": "DE PEDRO: PROYECTO DE COMUNICACIÓN QUE SOLICITA INFORME SOBRE LA SITUACIÓN ACTUAL DEL SERVICIO METEOROLOGICO NACIONAL (SMN) PARA GARANTIZAR EL FUNCIONAMIENTO ANTE LAS PROYECCIONES DE INTENSIFICACION DEL FENOMENO EL NIÑO DURANTE 2026-2027.",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2159.26/S/PC",
+    "fecha_mesa": "2026-12-22",
+    "dae": "99/2026",
+    "dae_tipo": "NORMAL",
+    "autores": [
+     "de Pedro , Eduardo Enrique"
+    ],
+    "autores_id": [
+     "545"
+    ],
+    "comisiones": [
+     {
+      "comision": "DE DEFENSA NACIONAL",
+      "orden": "1",
+      "ingreso": "23-12-2026"
+     }
+    ],
+    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/502076/downloadPdf"
+   }
+  },
+  {
+   "expediente": "2158/26",
+   "tipo": "PD",
+   "origen": "S",
+   "extracto": "DE PEDRO: PROYECTO DE DECLARACIÓN QUE REPUDIA LA NEGATIVA ARBITRARIA DEL CONICET Y DEL PEN, DE EFECTIVIZAR LAS ALTAS Y DESIGNACIONES DE INVESTIGADORES, SELECCIONADOS POR CONCURSO PUBLICO EN LA CARRERA DEL INVESTIGADOR CIENTIFICO Y TECNOLOGICO (CIC).",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2158.26/S/PD",
+    "fecha_mesa": "2026-12-22",
+    "dae": "99/2026",
+    "dae_tipo": "NORMAL",
+    "autores": [
+     "de Pedro , Eduardo Enrique"
+    ],
+    "autores_id": [
+     "545"
+    ],
+    "comisiones": [
+     {
+      "comision": "DE CIENCIA Y TECNOLOGÍA",
+      "orden": "1",
+      "ingreso": "23-12-2026"
+     }
+    ],
+    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/502075/downloadPdf"
+   }
+  },
+  {
+   "expediente": "2157/26",
+   "tipo": "PR",
+   "origen": "S",
+   "extracto": "COTO: PROYECTO DE RESOLUCION QUE CREA LA AGRUPACION DE PARLAMENTARIOS ARGENTINOS DE AMISTAD CON PARLAMENTARIOS DE LA REPUBLICA DE IRLANDA.",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2157.26/S/PR",
+    "fecha_mesa": "2026-12-22",
+    "dae": "99/2026",
+    "dae_tipo": "NORMAL",
+    "autores": [
+     "Coto , Agustín Pedro"
+    ],
+    "autores_id": [
+     "595"
+    ],
+    "comisiones": [
+     {
+      "comision": "DE RELACIONES EXTERIORES Y CULTO",
+      "orden": "1",
+      "ingreso": "23-12-2026"
+     }
+    ],
+    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/502074/downloadPdf"
+   }
+  },
+  {
+   "expediente": "2156/26",
+   "tipo": "PD",
+   "origen": "S",
+   "extracto": "AVILA: PROYECTO DE DECLARACIÓN QUE EXPRESA BENEPLACITO Y ADHIERE A LA CONMEMORACION DEL 115° ANIVERSARIO DE LA FUNDACION DEL DIARIO LA GACETA DE LA CDAD. DE SAN MIGUEL DE TUCUMAN, PROVINCIA HOMONIMA, EN AGOSTO DE 2027",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2156.26/S/PD",
+    "fecha_mesa": "2026-12-22",
+    "dae": "99/2026",
+    "dae_tipo": "NORMAL",
+    "autores": [
+     "Avila , Beatriz Luisa"
+    ],
+    "autores_id": [
+     "541"
+    ],
+    "comisiones": [
+     {
+      "comision": "DE SISTEMAS, MEDIOS DE COMUNICACIÓN Y LIBERTAD DE EXPRESIÓN",
+      "orden": "1",
+      "ingreso": "23-12-2026"
+     }
+    ],
+    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/502073/downloadPdf"
+   }
+  },
+  {
+   "expediente": "2155/26",
+   "tipo": "PR",
+   "origen": "S",
+   "extracto": "AVILA: PROYECTO DE RESOLUCION QUE DISPONE LA COLOCACIÓN DE UNA PLACA CONMEMORATIVA EN LA SEDE DEL DIARIO LA GACETA DE LA CDAD. DE SAN MIGUEL DE TUCUMAN.",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2155.26/S/PR",
+    "fecha_mesa": "2026-12-22",
+    "dae": "99/2026",
+    "dae_tipo": "NORMAL",
+    "autores": [
+     "Avila , Beatriz Luisa"
+    ],
+    "autores_id": [
+     "541"
+    ],
+    "comisiones": [
+     {
+      "comision": "DE EDUCACIÓN Y CULTURA",
+      "orden": "1",
+      "ingreso": "23-12-2026"
+     },
+     {
+      "comision": "DE PRESUPUESTO Y HACIENDA",
+      "orden": "2",
+      "ingreso": "23-12-2026"
+     }
+    ],
+    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/502072/downloadPdf"
+   }
+  },
+  {
+   "expediente": "2154/26",
+   "tipo": "PD",
+   "origen": "S",
+   "extracto": "CAPITANICH: PROYECTO DE DECLARACIÓN QUE EXPRESA PESAR POR EL FALLECIMIENTO DE LUIS LANDRISCINA, RECONOCIDO HUMORISTA, ACTOR Y NARRADOR POPULAR CHAQUEÑO, EL 19 DE DICIEMBRE DE 2026.",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2154.26/S/PD",
+    "fecha_mesa": "2026-12-22",
+    "dae": "99/2026",
+    "dae_tipo": "NORMAL",
+    "autores": [
+     "Capitanich , Jorge Milton"
+    ],
+    "autores_id": [
+     "285"
+    ],
+    "comisiones": [
+     {
+      "comision": "DE EDUCACIÓN Y CULTURA",
+      "orden": "1",
+      "ingreso": "23-12-2026"
+     }
+    ],
+    "texto_pdf": null
+   }
+  },
+  {
+   "expediente": "2153/26",
+   "tipo": "PC",
+   "origen": "S",
+   "extracto": "CAPITANICH: PROYECTO DE COMUNICACIÓN QUE SOLICITA INTERVENCION EN LA ARTICULACION CON EL GOBIERNO DE LA PROV. DEL CHACO Y MUNICIPIOS AFECTADOS A FIN DE ATENDER LA EMERGENCIA HIDRICA.",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2153.26/S/PC",
+    "fecha_mesa": "2026-12-22",
+    "dae": "99/2026",
+    "dae_tipo": "NORMAL",
+    "autores": [
+     "Capitanich , Jorge Milton"
+    ],
+    "autores_id": [
+     "285"
+    ],
+    "comisiones": [
+     {
+      "comision": "DE PRESUPUESTO Y HACIENDA",
+      "orden": "1",
+      "ingreso": "23-12-2026"
+     }
+    ],
+    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/502071/downloadPdf"
+   }
+  },
+  {
+   "expediente": "2152/26",
+   "tipo": "PC",
+   "origen": "S",
+   "extracto": "CAPITANICH: PROYECTO DE COMUNICACIÓN QUE SOLICITA INFORME SOBRE LA PRESTACION DE SERVICIO Y OBLIGACIONES ASUMIDAS POR LA EMPRESA CONCESIONARIA DEL TRAMO LITORAL DE LA RED FEDERAL DE CONCESIONES CORRESPONDIENTES A LAS R.N. NRO. 12 Y 16 DE LAS PROV. DE CHACO Y CORRIENTES.",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2152.26/S/PC",
+    "fecha_mesa": "2026-12-22",
+    "dae": "99/2026",
+    "dae_tipo": "NORMAL",
+    "autores": [
+     "Capitanich , Jorge Milton"
+    ],
+    "autores_id": [
+     "285"
+    ],
+    "comisiones": [
+     {
+      "comision": "DE INFRAESTRUCTURA, VIVIENDA Y TRANSPORTE",
+      "orden": "1",
+      "ingreso": "23-12-2026"
+     }
+    ],
+    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/502070/downloadPdf"
+   }
+  },
+  {
+   "expediente": "2151/26",
+   "tipo": "PC",
+   "origen": "S",
+   "extracto": "CAPITANICH: PROYECTO DE COMUNICACIÓN QUE SOLICITA INFORME SOBRE EL PROCEDIMIENTO DE ADQUISICION DE LA AERONAVE EMBRAER ERJ-140LR, ADJUDICADA A REGIONAL ONE INC, EN EL MARCO DE UNA LICITACION PUBLICA EN EL EXTERIOR.",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2151.26/S/PC",
+    "fecha_mesa": "2026-12-22",
+    "dae": "99/2026",
+    "dae_tipo": "NORMAL",
+    "autores": [
+     "Capitanich , Jorge Milton"
+    ],
+    "autores_id": [
+     "285"
+    ],
+    "comisiones": [
+     {
+      "comision": "DE DEFENSA NACIONAL",
+      "orden": "1",
+      "ingreso": "23-12-2026"
+     }
+    ],
+    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/502069/downloadPdf"
+   }
+  },
+  {
+   "expediente": "2150/26",
+   "tipo": "PR",
+   "origen": "S",
+   "extracto": "MONTE DE OCA: PROYECTO DE RESOLUCIÓN QUE DECLARA DE INTERES LA OBRA \"USHUAIA, RETRATOS DE OTROS TIEMPOS\", DE JORGE CASTELLI Y MARCELO MURPHY Y DISPONE SU IMPRESIÓN Y PUBLICACION.",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2150.26/S/PR",
+    "fecha_mesa": "2026-12-18",
+    "dae": "99/2026",
+    "dae_tipo": "NORMAL",
+    "autores": [
+     "Monte de Oca , María Belén"
+    ],
+    "autores_id": [
+     "596"
+    ],
+    "comisiones": [
+     {
+      "comision": "DE EDUCACIÓN Y CULTURA",
+      "orden": "1",
+      "ingreso": "23-12-2026"
+     },
+     {
+      "comision": "DE PRESUPUESTO Y HACIENDA",
+      "orden": "2",
+      "ingreso": "23-12-2026"
+     }
+    ],
+    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/502068/downloadPdf"
+   }
+  },
+  {
+   "expediente": "2139/26",
+   "tipo": "PL",
+   "origen": "S",
+   "extracto": "MARKS: PROYECTO DE LEY QUE INCORPORA AL CODIGO PENAL EL DELITO DE SECUESTRO DE INFORMACIÓN CON FINES EXTORSIVOS.",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2139.26/S/PL",
+    "fecha_mesa": "2026-12-17",
+    "dae": "98/2026",
+    "dae_tipo": "NORMAL",
+    "autores": [
+     "Marks , Ana Inés"
+    ],
+    "autores_id": [
+     "589"
+    ],
+    "comisiones": [
+     {
+      "comision": "DE JUSTICIA Y ASUNTOS PENALES",
+      "orden": "1",
+      "ingreso": "23-12-2026"
+     }
+    ],
+    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/502067/downloadPdf"
+   }
+  },
+  {
+   "expediente": "2138/26",
+   "tipo": "CC",
+   "origen": "S",
+   "extracto": "COMISIÓN BICAMERAL DE REFORMA DEL ESTADO -LEY 23696-: REMITE COPIA DE DICTAMEN DE MINORÍA SOBRE LA EMPRESA CITELEC S.A.",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2138.26/S/CC",
+    "fecha_mesa": "2026-12-17",
+    "dae": "Sin asignar",
+    "dae_tipo": null,
+    "autores": [],
+    "autores_id": [],
+    "comisiones": [
+     {
+      "comision": "BICAMERAL DE REFORMA DEL ESTADO Y DEL SEGUIMIENTO DE LAS PRIVATIZACIONES (LEY 23.696)",
+      "orden": "1",
+      "ingreso": null
+     }
+    ],
+    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/502066/downloadPdf"
+   }
+  },
+  {
+   "expediente": "2137/26",
+   "tipo": "CC",
+   "origen": "S",
+   "extracto": "COMISIÓN BICAMERAL DE REFORMA DEL ESTADO -LEY 23696-: REMITE COPIA DE DICTAMEN DE MINORÍA SOBRE COMPLEJOS HIDROELECTRICOS DEL COMAHUE",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2137.26/S/CC",
+    "fecha_mesa": "2026-12-17",
+    "dae": "Sin asignar",
+    "dae_tipo": null,
+    "autores": [],
+    "autores_id": [],
+    "comisiones": [
+     {
+      "comision": "BICAMERAL DE REFORMA DEL ESTADO Y DEL SEGUIMIENTO DE LAS PRIVATIZACIONES (LEY 23.696)",
+      "orden": "1",
+      "ingreso": null
+     }
+    ],
+    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/502065/downloadPdf"
+   }
+  },
+  {
+   "expediente": "2136/26",
+   "tipo": "PD",
+   "origen": "S",
+   "extracto": "ABDALA: PROYECTO DE DECLARACIÓN QUE EXPRESA BENEPLÁCITO POR EL PREMIO \"BEST TOURISM VILLAGES 2026\", OTORGADO POR LA ORGANIZACIÓN MUNDIAL DEL TURISMO A LA LOC. \"EL TRAPICHE\", PROV. DE SAN LUIS.",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2136.26/S/PD",
+    "fecha_mesa": "2026-12-17",
+    "dae": "98/2026",
+    "dae_tipo": "NORMAL",
+    "autores": [
+     "Abdala , Bartolomé Esteban"
+    ],
+    "autores_id": [
+     "564"
+    ],
+    "comisiones": [
+     {
+      "comision": "DE TURISMO",
+      "orden": "1",
+      "ingreso": "23-12-2026"
+     }
+    ],
+    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/502064/downloadPdf"
+   }
+  },
+  {
+   "expediente": "2135/26",
+   "tipo": "PD",
+   "origen": "S",
+   "extracto": "SCHNEIDER: PROYECTO DE DECLARACIÓN QUE EXPRESA BENEPLACITO POR EL 85° ANIVERSARIO DE LA FUNDACIÓN DE CORONEL DU GRATY, LOC. DE LA PROV. DEL CHACO, EL 26 DE ENERO DE 2027.",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2135.26/S/PD",
+    "fecha_mesa": "2026-12-17",
+    "dae": "98/2026",
+    "dae_tipo": "NORMAL",
+    "autores": [
+     "Schneider , Silvana Lorena"
+    ],
+    "autores_id": [
+     "579"
+    ],
+    "comisiones": [
+     {
+      "comision": "DE ASUNTOS ADMINISTRATIVOS Y MUNICIPALES",
+      "orden": "1",
+      "ingreso": "23-12-2026"
+     }
+    ],
+    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/502063/downloadPdf"
+   }
+  },
+  {
+   "expediente": "2134/26",
+   "tipo": "PD",
+   "origen": "S",
+   "extracto": "SCHNEIDER: PROYECTO DE DECLARACIÓN QUE EXPRESA BENEPLACITO POR EL 46° ANIVERSARIO DE LA FUNDACION DE SUDOESTE TELEVISORA COLOR (STC) DE LA LOC. DE CHARATA, PROV. DEL CHACO, EL 3 DE ENERO DE 2027.",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2134.26/S/PD",
+    "fecha_mesa": "2026-12-17",
+    "dae": "98/2026",
+    "dae_tipo": "NORMAL",
+    "autores": [
+     "Schneider , Silvana Lorena"
+    ],
+    "autores_id": [
+     "579"
+    ],
+    "comisiones": [
+     {
+      "comision": "DE SISTEMAS, MEDIOS DE COMUNICACIÓN Y LIBERTAD DE EXPRESIÓN",
+      "orden": "1",
+      "ingreso": "23-12-2026"
+     }
+    ],
+    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/502062/downloadPdf"
+   }
+  },
+  {
+   "expediente": "2133/26",
+   "tipo": "PD",
+   "origen": "S",
+   "extracto": "SCHNEIDER: PROYECTO DE DECLARACIÓN QUE EXPRESA BENEPLACITO POR EL 149° ANIVERSARIO DE LA FUNDACION DE RESISTENCIA, CAPITAL DE LA PROV. DEL CHACO, EL 2 DE FEBRERO DE 2027.",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2133.26/S/PD",
+    "fecha_mesa": "2026-12-17",
+    "dae": "98/2026",
+    "dae_tipo": "NORMAL",
+    "autores": [
+     "Schneider , Silvana Lorena"
+    ],
+    "autores_id": [
+     "579"
+    ],
+    "comisiones": [
+     {
+      "comision": "DE ASUNTOS ADMINISTRATIVOS Y MUNICIPALES",
+      "orden": "1",
+      "ingreso": "23-12-2026"
+     }
+    ],
+    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/502061/downloadPdf"
+   }
+  },
+  {
+   "expediente": "2132/26",
+   "tipo": "PL",
+   "origen": "S",
+   "extracto": "MENDOZA Y OTROS: PROYECTO DE LEY QUE ESTABLECE EL BONO PREVISIONAL CON CARÁCTER PERMANENTE Y SU ACTUALIZACION MENSUAL.",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2132.26/S/PL",
+    "fecha_mesa": "2026-12-17",
+    "dae": "98/2026",
+    "dae_tipo": "NORMAL",
+    "autores": [
+     "Mendoza , Sandra Mariela",
+     "Moises , María Carolina",
+     "Andrada , Guillermo Eduardo"
+    ],
+    "autores_id": [
+     "540",
+     "554",
+     "519"
+    ],
+    "comisiones": [
+     {
+      "comision": "DE TRABAJO Y PREVISIÓN SOCIAL",
+      "orden": "1",
+      "ingreso": "23-12-2026"
+     },
+     {
+      "comision": "DE PRESUPUESTO Y HACIENDA",
+      "orden": "2",
+      "ingreso": "23-12-2026"
+     }
+    ],
+    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/502060/downloadPdf"
+   }
+  },
+  {
+   "expediente": "2131/26",
+   "tipo": "PD",
+   "origen": "S",
+   "extracto": "BULLRICH Y OTROS: PROYECTO DE DECLARACIÓN QUE REPUDIA LA CONDENA A PRISIÓN DEL CIUDADANO ARGENTINO GERMÁN DARÍO GIULIANI, EN LA REP. BOLIVARIANA DE VENEZUELA, Y OTRAS CUESTIONES CONEXAS.",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2131.26/S/PD",
+    "fecha_mesa": "2026-12-16",
+    "dae": "98/2026",
+    "dae_tipo": "NORMAL",
+    "autores": [
+     "Bullrich , Patricia",
+     "Olivera Lucero , Bruno Antonio",
+     "Monteverde , Agustín Aníbal",
+     "Almeida , Romina María",
+     "Coto , Agustín Pedro",
+     "López , Claudia Cecilia",
+     "Juez , Luis Alfredo",
+     "Monte de Oca , María Belén",
+     "Alvarez Rivero , Carmen",
+     "Orozco , María Emilia",
+     "Fullone , Enzo Paolo",
+     "Avila , Beatriz Luisa",
+     "Terenzi , Edith Elizabeth",
+     "Goerling Lara , Enrique Martín",
+     "Losada , Carolina",
+     "Bedia , Vilma Facunda",
+     "Guzmán Coraita , Gonzalo",
+     "Abdala , Bartolomé Esteban",
+     "Godoy , Juan Cruz"
+    ],
+    "autores_id": [
+     "580",
+     "563",
+     "581",
+     "583",
+     "595",
+     "597",
+     "400",
+     "596",
+     "522",
+     "591",
+     "590",
+     "541",
+     "528",
+     "560",
+     "536",
+     "553",
+     "592",
+     "564",
+     "578"
+    ],
+    "comisiones": [
+     {
+      "comision": "DE RELACIONES EXTERIORES Y CULTO",
+      "orden": "1",
+      "ingreso": "23-12-2026"
+     }
+    ],
+    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/502059/downloadPdf"
+   }
+  },
+  {
+   "expediente": "2130/26",
+   "tipo": "PD",
+   "origen": "S",
+   "extracto": "HUALA: PROYECTO DE DECLARACIÓN QUE EXPRESA BENEPLÁCITO Y RECONOCE AL PATINADOR PAMPEANO IGNACIO GUTIERREZ, POR LA OBTENCIÓN DEL NOVENO PUESTO MUNDIAL EN LA DISCIPLINA DE PATINAJE ARTISTICO, EN LA CDAD. DE ASUNCIÓN, REP. DEL PARAGUAY, ENTRE EL 2 Y 18 DE OCTUBRE DE 2026.",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2130.26/S/PD",
+    "fecha_mesa": "2026-12-16",
+    "dae": "98/2026",
+    "dae_tipo": "NORMAL",
+    "autores": [
+     "Huala , María Victoria"
+    ],
+    "autores_id": [
+     "531"
+    ],
+    "comisiones": [
+     {
+      "comision": "DE DEPORTE",
+      "orden": "1",
+      "ingreso": "23-12-2026"
+     }
+    ],
+    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/502058/downloadPdf"
+   }
+  },
+  {
+   "expediente": "2129/26",
+   "tipo": "PD",
+   "origen": "S",
+   "extracto": "HUALA: PROYECTO DE DECLARACIÓN QUE EXPRESA BENEPLÁCITO Y RECONOCE A LA MUNICIPALIDAD DE 25 DE MAYO, PROV. DE LA PAMPA, POR EL PROCESO DE FORMACION Y FORTALECIMIENTO INSTITUCIONAL EN EL MARCO DEL PROGRAMA DE ENTRETENIMIENTO PARA UNA GESTION EFICIENTE DE LA RED DE INNOVACION LOCAL (RIL), Y OTRAS CUE",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2129.26/S/PD",
+    "fecha_mesa": "2026-12-16",
+    "dae": "98/2026",
+    "dae_tipo": "NORMAL",
+    "autores": [
+     "Huala , María Victoria"
+    ],
+    "autores_id": [
+     "531"
+    ],
+    "comisiones": [
+     {
+      "comision": "DE ASUNTOS ADMINISTRATIVOS Y MUNICIPALES",
+      "orden": "1",
+      "ingreso": "23-12-2026"
+     }
+    ],
+    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/502057/downloadPdf"
+   }
+  },
+  {
+   "expediente": "2128/26",
+   "tipo": "PC",
+   "origen": "S",
+   "extracto": "CAPITANICH: PROYECTO DE COMUNICACIÓN QUE SOLICITA INFORME SOBRE EL MEMORANDO DE ENTENDIMIENTO CON EL GOBIERNO DE LOS ESTADOS UNIDOS DE AMÉRICA, RELATIVO AL DENOMINADO \"TECHNOLOGY PROSPERITY DEAL\", SUSCRIPTO EL 14 DE DICIEMBRE DE 2026.",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2128.26/S/PC",
+    "fecha_mesa": "2026-12-16",
+    "dae": "98/2026",
+    "dae_tipo": "NORMAL",
+    "autores": [
+     "Capitanich , Jorge Milton"
+    ],
+    "autores_id": [
+     "285"
+    ],
+    "comisiones": [
+     {
+      "comision": "DE RELACIONES EXTERIORES Y CULTO",
+      "orden": "1",
+      "ingreso": "23-12-2026"
+     }
+    ],
+    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/502056/downloadPdf"
+   }
+  },
+  {
+   "expediente": "2127/26",
+   "tipo": "PD",
+   "origen": "S",
+   "extracto": "CAPITANICH: PROYECTO DE DECLARACIÓN QUE DECLARA DE INTERÉS EL PROYECTO URBANO Y ARQUITECTÓNICO \"CAMINO DE LA MEMORIA, LA VERDAD Y LA JUSTICIA EN EL CENTRO DE RESISTENCIA\", IMPULSADO POR LOS ARQUITECTOS CARLOS RAÚL ARANDA Y ANA MARÍA RUIZ.",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2127.26/S/PD",
+    "fecha_mesa": "2026-12-16",
+    "dae": "98/2026",
+    "dae_tipo": "NORMAL",
+    "autores": [
+     "Capitanich , Jorge Milton"
+    ],
+    "autores_id": [
+     "285"
+    ],
+    "comisiones": [
+     {
+      "comision": "DE INFRAESTRUCTURA, VIVIENDA Y TRANSPORTE",
+      "orden": "1",
+      "ingreso": "23-12-2026"
+     }
+    ],
+    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/502054/downloadPdf"
+   }
+  },
+  {
+   "expediente": "2126/26",
+   "tipo": "PL",
+   "origen": "S",
+   "extracto": "CORPACCI: PROYECTO DE LEY QUE CREA EL PROGRAMA NACIONAL DE CIENCIA ESCOLAR INTERCULTURAL Y PRODUCTIVA.",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2126.26/S/PL",
+    "fecha_mesa": "2026-12-16",
+    "dae": "97/2026",
+    "dae_tipo": "NORMAL",
+    "autores": [
+     "Corpacci , Lucía Benigna"
+    ],
+    "autores_id": [
+     "398"
+    ],
+    "comisiones": [
+     {
+      "comision": "DE EDUCACIÓN Y CULTURA",
+      "orden": "1",
+      "ingreso": "23-12-2026"
+     },
+     {
+      "comision": "DE PRESUPUESTO Y HACIENDA",
+      "orden": "2",
+      "ingreso": "23-12-2026"
+     }
+    ],
+    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/502055/downloadPdf"
+   }
+  },
+  {
+   "expediente": "2125/26",
+   "tipo": "PL",
+   "origen": "S",
+   "extracto": "MARKS: PROYECTO DE LEY DE FORTALECIMIENTO DE LA EDUCACION AMBIENTAL INTEGRAL.",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2125.26/S/PL",
+    "fecha_mesa": "2026-12-16",
+    "dae": "97/2026",
+    "dae_tipo": "NORMAL",
+    "autores": [
+     "Marks , Ana Inés"
+    ],
+    "autores_id": [
+     "589"
+    ],
+    "comisiones": [
+     {
+      "comision": "DE EDUCACIÓN Y CULTURA",
+      "orden": "1",
+      "ingreso": "23-12-2026"
+     },
+     {
+      "comision": "DE AMBIENTE Y DESARROLLO SUSTENTABLE",
+      "orden": "2",
+      "ingreso": "23-12-2026"
+     }
+    ],
+    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/502053/downloadPdf"
+   }
+  },
+  {
+   "expediente": "2124/26",
+   "tipo": "PL",
+   "origen": "S",
+   "extracto": "MARKS: PROYECTO DE LEY DE DERECHO A LA CONSULTA EN MATERIA AMBIENTAL.",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2124.26/S/PL",
+    "fecha_mesa": "2026-12-16",
+    "dae": "97/2026",
+    "dae_tipo": "NORMAL",
+    "autores": [
+     "Marks , Ana Inés"
+    ],
+    "autores_id": [
+     "589"
+    ],
+    "comisiones": [
+     {
+      "comision": "DE AMBIENTE Y DESARROLLO SUSTENTABLE",
+      "orden": "1",
+      "ingreso": "23-12-2026"
+     },
+     {
+      "comision": "DE ASUNTOS CONSTITUCIONALES",
+      "orden": "2",
+      "ingreso": "23-12-2026"
+     }
+    ],
+    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/502052/downloadPdf"
+   }
+  },
+  {
+   "expediente": "2123/26",
+   "tipo": "PL",
+   "origen": "S",
+   "extracto": "MARKS: PROYECTO DE LEY QUE ESTABLECE EL CANJE DE DEUDA EXTERNA COMO MECANISMO DE FINANCIAMIENTO PARA LA GESTIÓN AMBIENTAL.",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2123.26/S/PL",
+    "fecha_mesa": "2026-12-16",
+    "dae": "97/2026",
+    "dae_tipo": "NORMAL",
+    "autores": [
+     "Marks , Ana Inés"
+    ],
+    "autores_id": [
+     "589"
+    ],
+    "comisiones": [
+     {
+      "comision": "DE AMBIENTE Y DESARROLLO SUSTENTABLE",
+      "orden": "1",
+      "ingreso": "23-12-2026"
+     },
+     {
+      "comision": "DE PRESUPUESTO Y HACIENDA",
+      "orden": "2",
+      "ingreso": "23-12-2026"
+     }
+    ],
+    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/502051/downloadPdf"
+   }
+  },
+  {
+   "expediente": "2122/26",
+   "tipo": "PC",
+   "origen": "S",
+   "extracto": "BAHL: PROYECTO DE COMUNICACIÓN QUE SOLICITA EN ARTICULACION CON EL BCRA, IMPULSAR MECANISMOS DE ALIVIO Y RENEGOCIACION DE DEUDAS DE CONSUMO PARA PERSONAS Y FAMILIAS SOBREENDEUDADAS Y OTRAS CUESTIONES CONEXAS.",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2122.26/S/PC",
+    "fecha_mesa": "2026-12-16",
+    "dae": "97/2026",
+    "dae_tipo": "NORMAL",
+    "autores": [
+     "Bahl , Adán Humberto"
+    ],
+    "autores_id": [
+     "584"
+    ],
+    "comisiones": [
+     {
+      "comision": "DE PRESUPUESTO Y HACIENDA",
+      "orden": "1",
+      "ingreso": "23-12-2026"
+     }
+    ],
+    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/502050/downloadPdf"
+   }
+  },
+  {
+   "expediente": "2121/26",
+   "tipo": "PC",
+   "origen": "S",
+   "extracto": "FERNANDEZ SAGASTI: PROYECTO DE COMUNICACIÓN QUE SOLICITA INFORME SOBRE LA OPERACIÓN DE TRANSFERENCIA DEL CONTROL ACCIONARIO DE LAS FIRMAS SOCIEDAD MINERA ARGENTINA S.A. Y LUNCAY S.A. Y OTRAS CUESTIONES CONEXAS.",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2121.26/S/PC",
+    "fecha_mesa": "2026-12-16",
+    "dae": "97/2026",
+    "dae_tipo": "NORMAL",
+    "autores": [
+     "Fernández Sagasti , Anabel"
+    ],
+    "autores_id": [
+     "468"
+    ],
+    "comisiones": [
+     {
+      "comision": "DE ASUNTOS ADMINISTRATIVOS Y MUNICIPALES",
+      "orden": "1",
+      "ingreso": "23-12-2026"
+     }
+    ],
+    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/502049/downloadPdf"
+   }
+  },
+  {
+   "expediente": "2120/26",
+   "tipo": "PD",
+   "origen": "S",
+   "extracto": "ROJAS DECUT Y ARCE: PROYECTO DE DECLARACIÓN QUE EXPRESA BENEPLACITO POR LA SELECCIÓN DE GABRIELA BÜTTNER, DOCENTE DE LA PROV. DE MISIONES, COMO FINALISTA DEL GLOBAL TEACHER PRIZE 2027.",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2120.26/S/PD",
+    "fecha_mesa": "2026-12-14",
+    "dae": "97/2026",
+    "dae_tipo": "NORMAL",
+    "autores": [
+     "Rojas Decut , Sonia Elizabeth",
+     "Arce , Carlos Omar"
+    ],
+    "autores_id": [
+     "559",
+     "558"
+    ],
+    "comisiones": [
+     {
+      "comision": "DE EDUCACIÓN Y CULTURA",
+      "orden": "1",
+      "ingreso": "23-12-2026"
+     }
+    ],
+    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/502048/downloadPdf"
+   }
+  },
+  {
+   "expediente": "2119/26",
+   "tipo": "PC",
+   "origen": "S",
+   "extracto": "CAPITANICH Y BAHL: PROYECTO DE COMUNICACIÓN QUE SOLICITA INFORME SOBRE DIVERSOS PUNTOS RESPECTO AL PROCEDIMIENTO DE ENAJENACION Y PRIVATIZACION DE ENARSA, TERMOELÉCTRICA MANUEL BELGRANO S.A. TERMOELÉCTRICA JOSÉ DE SAN MARTÍN S.A. Y CENTRAL TERMOELÉCTRICA GUILLERMO BROWN S.A. MEDIANTE EL DECRE",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2119.26/S/PC",
+    "fecha_mesa": "2026-12-14",
+    "dae": "97/2026",
+    "dae_tipo": "NORMAL",
+    "autores": [
+     "Capitanich , Jorge Milton",
+     "Bahl , Adán Humberto"
+    ],
+    "autores_id": [
+     "285",
+     "584"
+    ],
+    "comisiones": [
+     {
+      "comision": "DE MINERÍA, ENERGÍA Y COMBUSTIBLES",
+      "orden": "1",
+      "ingreso": "23-12-2026"
+     },
+     {
+      "comision": "BICAMERAL DE REFORMA DEL ESTADO Y DEL SEGUIMIENTO DE LAS PRIVATIZACIONES (LEY 23.696) Solo para conocimiento : 2",
+      "orden": null,
+      "ingreso": "23-12-2026"
+     }
+    ],
+    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/502047/downloadPdf"
+   }
+  },
+  {
+   "expediente": "2118/26",
+   "tipo": "PD",
+   "origen": "S",
+   "extracto": "ROJAS DECUT: PROYECTO DE DECLARACIÓN QUE EXPRESA BENEPLÁCITO POR LA SELECCIÓN DE LOS DOCENTES GABRIELA BÜTTNER Y SEBASTIAN MUÑOZ ENTRE LOS 50 FINALISTAS DEL GLOBAL TEACHER PRIZE 2027, OTORGADO POR LA FUNDACIÓN VARKEY Y LA UNESCO.",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2118.26/S/PD",
+    "fecha_mesa": "2026-12-14",
+    "dae": "97/2026",
+    "dae_tipo": "NORMAL",
+    "autores": [
+     "Rojas Decut , Sonia Elizabeth"
+    ],
+    "autores_id": [
+     "559"
+    ],
+    "comisiones": [
+     {
+      "comision": "DE EDUCACIÓN Y CULTURA",
+      "orden": "1",
+      "ingreso": "23-12-2026"
+     }
+    ],
+    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/502046/downloadPdf"
+   }
+  },
+  {
+   "expediente": "2117/26",
+   "tipo": "PC",
+   "origen": "S",
+   "extracto": "DE PEDRO: PROYECTO DE COMUNICACIÓN QUE SOLICITA INFORME SOBRE DIVERSOS PUNTOS RELACIONADOS CON EL PROCESO DE PRIVATIZACIÓN DE LAS CENTRALES TERMOELÉCTRICAS MANUEL BELGRANO S.A. Y JOSÉ DE SAN MARTÍN S.A.",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2117.26/S/PC",
+    "fecha_mesa": "2026-12-11",
+    "dae": "97/2026",
+    "dae_tipo": "NORMAL",
+    "autores": [
+     "de Pedro , Eduardo Enrique"
+    ],
+    "autores_id": [
+     "545"
+    ],
+    "comisiones": [
+     {
+      "comision": "DE MINERÍA, ENERGÍA Y COMBUSTIBLES",
+      "orden": "1",
+      "ingreso": "23-12-2026"
+     },
+     {
+      "comision": "BICAMERAL DE REFORMA DEL ESTADO Y DEL SEGUIMIENTO DE LAS PRIVATIZACIONES (LEY 23.696) Solo para conocimiento : 2",
+      "orden": null,
+      "ingreso": "23-12-2026"
+     }
+    ],
+    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/502045/downloadPdf"
+   }
+  },
+  {
+   "expediente": "2116/26",
+   "tipo": "PR",
+   "origen": "S",
+   "extracto": "LOPEZ FLORENCIA: PROYECTO DE RESOLUCIÓN QUE CITA AL MINISTRO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO DE LA NACIÓN, SR. PABLO QUIRNO, DE CONFORMIDAD AL ART. 71 DE LA C.N., A FIN DE BRINDAR INFORME SOBRE DIVERSOS PUNTOS RESPECTO A LA INTERVENCIÓN DE IMPEDIR EL INGRESO AL TERRITORIO",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2116.26/S/PR",
+    "fecha_mesa": "2026-12-11",
+    "dae": "97/2026",
+    "dae_tipo": "NORMAL",
+    "autores": [
+     "López , María Florencia"
+    ],
+    "autores_id": [
+     "555"
+    ],
+    "comisiones": [
+     {
+      "comision": "DE ASUNTOS CONSTITUCIONALES",
+      "orden": "1",
+      "ingreso": "23-12-2026"
+     },
+     {
+      "comision": "DE RELACIONES EXTERIORES Y CULTO",
+      "orden": "2",
+      "ingreso": "23-12-2026"
+     }
+    ],
+    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/502044/downloadPdf"
+   }
+  },
+  {
+   "expediente": "2115/26",
+   "tipo": "PL",
+   "origen": "S",
+   "extracto": "BULLRICH: PROYECTO DE LEY QUE MODIFICA EL CODIGO PENAL DE LA NACION Y EL PROCESAL PENAL FEDERAL, RESPECTO DE LA VIOLENCIA SEXUAL DIGITAL, DEEPFAKES Y SUPLANTACION DE IDENTIDAD.",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2115.26/S/PL",
+    "fecha_mesa": "2026-12-11",
+    "dae": "97/2026",
+    "dae_tipo": "NORMAL",
+    "autores": [
+     "Bullrich , Patricia"
+    ],
+    "autores_id": [
+     "580"
+    ],
+    "comisiones": [
+     {
+      "comision": "DE JUSTICIA Y ASUNTOS PENALES",
+      "orden": "1",
+      "ingreso": "23-12-2026"
+     }
+    ],
+    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/502043/downloadPdf"
+   }
+  },
+  {
+   "expediente": "2114/26",
+   "tipo": "PR",
+   "origen": "S",
+   "extracto": "DI TULLIO Y OTROS: PROYECTO DE RESOLUCION QUE CITA AL JEFE DE GABINETE DE MINISTROS, CPN DIEGO CESAR SANTILLI, DE CONFORMIDAD AL ART. 71 DE LA C.N. A FIN DE BRINDAR INFORME SOBRE LA DECISIÓN DE LA DIRECCION NACIONAL DE MIGRACIONES DE IMPEDIR EL INGRESO AL TERRITORIO ARGENTINO AL DIPUTADO DEL REINO",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2114.26/S/PR",
+    "fecha_mesa": "2026-12-11",
+    "dae": "97/2026",
+    "dae_tipo": "NORMAL",
+    "autores": [
+     "Di Tullio , Juliana",
+     "Marks , Ana Inés",
+     "Linares , Carlos Alberto",
+     "Neder , José Emilio",
+     "Kirchner , Alicia Margarita Antonia",
+     "López , Cándida Cristina",
+     "Capitanich , Jorge Milton",
+     "González , María Teresa Margarita"
+    ],
+    "autores_id": [
+     "517",
+     "589",
+     "529",
+     "510",
+     "366",
+     "574",
+     "285",
+     "477"
+    ],
+    "comisiones": [
+     {
+      "comision": "DE ASUNTOS CONSTITUCIONALES",
+      "orden": "1",
+      "ingreso": "23-12-2026"
+     },
+     {
+      "comision": "DE RELACIONES EXTERIORES Y CULTO",
+      "orden": "2",
+      "ingreso": "23-12-2026"
+     }
+    ],
+    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/502042/downloadPdf"
+   }
+  },
+  {
+   "expediente": "2113/26",
+   "tipo": "PL",
+   "origen": "S",
+   "extracto": "UÑAC: PROYECTO DE LEY QUE ESTABLECE UN REGIMEN DE TOPE A LOS AUMENTOS DE TARIFAS DE SERVICIOS PUBLICOS Y DE BIENES Y SERVICIOS CONCESIONADOS POR EL ESTADO NACIONAL.",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2113.26/S/PL",
+    "fecha_mesa": "2026-12-11",
+    "dae": "97/2026",
+    "dae_tipo": "NORMAL",
+    "autores": [
+     "Uñac , Sergio Mauricio"
+    ],
+    "autores_id": [
+     "561"
+    ],
+    "comisiones": [
+     {
+      "comision": "DE MINERÍA, ENERGÍA Y COMBUSTIBLES",
+      "orden": "1",
+      "ingreso": "23-12-2026"
+     },
+     {
+      "comision": "DE PRESUPUESTO Y HACIENDA",
+      "orden": "2",
+      "ingreso": "23-12-2026"
+     },
+     {
+      "comision": "DE LEGISLACIÓN GENERAL",
+      "orden": "3",
+      "ingreso": "23-12-2026"
+     }
+    ],
+    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/502041/downloadPdf"
+   }
+  },
+  {
+   "expediente": "2112/26",
+   "tipo": "PL",
+   "origen": "S",
+   "extracto": "UÑAC: PROYECTO DE LEY QUE PROMUEVE ALIVIO TARIFARIO Y FOMENTO DE ENERGIA SOLAR DOMICILIARIA.",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2112.26/S/PL",
+    "fecha_mesa": "2026-12-11",
+    "dae": "97/2026",
+    "dae_tipo": "NORMAL",
+    "autores": [
+     "Uñac , Sergio Mauricio"
+    ],
+    "autores_id": [
+     "561"
+    ],
+    "comisiones": [
+     {
+      "comision": "DE MINERÍA, ENERGÍA Y COMBUSTIBLES",
+      "orden": "1",
+      "ingreso": "23-12-2026"
+     },
+     {
+      "comision": "DE PRESUPUESTO Y HACIENDA",
+      "orden": "2",
+      "ingreso": "23-12-2026"
+     },
+     {
+      "comision": "DE JUSTICIA Y ASUNTOS PENALES",
+      "orden": "3",
+      "ingreso": "23-12-2026"
+     }
+    ],
+    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/502040/downloadPdf"
+   }
+  },
+  {
+   "expediente": "2111/26",
+   "tipo": "PC",
+   "origen": "S",
+   "extracto": "KIRCHNER: PROYECTO DE COMUNICACIÓN QUE SOLICITA INFORME SOBRE DIVERSOS ASPECTOS DEL PLAN NACIONAL DE FORTALECIMIENTO ESTRATÉGICO DEL SISTEMA REGISTRAL DE ASPIRANTES A GUARDA CON FINES ADOPTIVOS, APROBADO POR RESOLUCIÓN 590/26 DEL MINISTERIO DE JUSTICIA.",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2111.26/S/PC",
+    "fecha_mesa": "2026-12-11",
+    "dae": "97/2026",
+    "dae_tipo": "NORMAL",
+    "autores": [
+     "Kirchner , Alicia Margarita Antonia"
+    ],
+    "autores_id": [
+     "366"
+    ],
+    "comisiones": [
+     {
+      "comision": "DE JUSTICIA Y ASUNTOS PENALES",
+      "orden": "1",
+      "ingreso": "23-12-2026"
+     }
+    ],
+    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/502039/downloadPdf"
+   }
+  },
+  {
+   "expediente": "2110/26",
+   "tipo": "PC",
+   "origen": "S",
+   "extracto": "KIRCHNER: PROYECTO DE COMUNICACIÓN QUE SOLICITA INFORME SOBRE DIVERSOS ASPECTOS RELATIVOS A LA LUCHA CONTRA LA TRATA Y EXPLOTACIÓN DE PERSONAS Y A LA ASISTENCIA A SUS VÍCTIMAS.",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2110.26/S/PC",
+    "fecha_mesa": "2026-12-11",
+    "dae": "97/2026",
+    "dae_tipo": "NORMAL",
+    "autores": [
+     "Kirchner , Alicia Margarita Antonia"
+    ],
+    "autores_id": [
+     "366"
+    ],
+    "comisiones": [
+     {
+      "comision": "DE DERECHOS Y GARANTÍAS",
+      "orden": "1",
+      "ingreso": "23-12-2026"
+     }
+    ],
+    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/502038/downloadPdf"
+   }
+  },
+  {
+   "expediente": "2109/26",
+   "tipo": "PL",
+   "origen": "S",
+   "extracto": "CRISTINA: PROYECTO DE LEY QUE MODIFICA EL ART. 49 DE SU SIMILAR 26.061 -PROTECCIÓN INTEGRAL DE LOS DERECHOS DE LAS NIÑAS, NIÑOS Y ADOLESCENTES-, RESPECTO DE LA DESIGNACIÓN Y CANTIDAD DE INTEGRANTES DE LA COMISIÓN BICAMERAL PERMANENTE DEL DEFENSOR DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2109.26/S/PL",
+    "fecha_mesa": "2026-12-10",
+    "dae": "97/2026",
+    "dae_tipo": "NORMAL",
+    "autores": [
+     "Cristina , Andrea Marcela"
+    ],
+    "autores_id": [
+     "570"
+    ],
+    "comisiones": [
+     {
+      "comision": "DE POBLACIÓN Y DESARROLLO HUMANO",
+      "orden": "1",
+      "ingreso": "23-12-2026"
+     },
+     {
+      "comision": "DE LEGISLACIÓN GENERAL",
+      "orden": "2",
+      "ingreso": "23-12-2026"
+     },
+     {
+      "comision": "BICAMERAL PERMANENTE DEL DEFENSOR DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES (LEY 26.061) Solo para conocimiento : 3",
+      "orden": null,
+      "ingreso": "23-12-2026"
+     }
+    ],
+    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/502037/downloadPdf"
+   }
+  },
+  {
+   "expediente": "2108/26",
+   "tipo": "PL",
+   "origen": "S",
+   "extracto": "CRISTINA: PROYECTO DE LEY QUE DECLARA BIEN HISTÓRICO NACIONAL, EN LOS TÉRMINOS DE LA LEY 12.665 Y 25.197, AL EDIFICIO DONDE FUNCIONARA LA GOBERNACIÓN MILITAR DE COMODORO RIVADAVIA, SITO EN LA CALLE HIPÓLITO YRIGOYEN 650, CDAD. DE COMODORO RIVADAVIA, PROV. DEL CHUBUT.",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2108.26/S/PL",
+    "fecha_mesa": "2026-12-10",
+    "dae": "97/2026",
+    "dae_tipo": "NORMAL",
+    "autores": [
+     "Cristina , Andrea Marcela"
+    ],
+    "autores_id": [
+     "570"
+    ],
+    "comisiones": [
+     {
+      "comision": "DE EDUCACIÓN Y CULTURA",
+      "orden": "1",
+      "ingreso": "23-12-2026"
+     }
+    ],
+    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/502036/downloadPdf"
+   }
+  },
+  {
+   "expediente": "374/26",
+   "tipo": "DC",
+   "origen": "PE",
+   "extracto": "JEFATURA DE GABINETE: REMITE MENSAJE Nº 54/26 QUE COMUNICA EL DICTADO DEL DECRETO DE NECESIDAD Y URGENCIA Nº 1483/26, QUE SUSTITUYE EL ARTÍCULO 97 DE LA LEY DE EDUCACIÓN NACIONAL N° 26.206 Y S/M.",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/374.26/PE/DC",
+    "fecha_mesa": "2026-12-22",
+    "dae": "99/2026",
+    "dae_tipo": "NORMAL",
+    "autores": [],
+    "autores_id": [],
+    "comisiones": [
+     {
+      "comision": "BICAMERAL PERMANENTE DE TRÁMITE LEGISLATIVO (LEY 26.122)",
+      "orden": "1",
+      "ingreso": "22-12-2026"
+     }
+    ],
+    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/502025/downloadPdf"
+   }
+  },
+  {
+   "expediente": "372/26",
+   "tipo": "DC",
+   "origen": "PE",
+   "extracto": "JEFATURA DE GABINETE: REMITE MENSAJE Nº 52/26 QUE COMUNICA EL DICTADO DEL DECRETO Nº 1441/26, SOBRE PRORROGA DE JURISDICCIÓN - OBRA DE AMPLIACION DEL SISTEMA DE TRANSPORTE DE ENERGIA ELECTRICA EN ALTA TENSION \"AMBA I\".",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/372.26/PE/DC",
+    "fecha_mesa": "2026-12-21",
+    "dae": "99/2026",
+    "dae_tipo": "NORMAL",
+    "autores": [],
+    "autores_id": [],
+    "comisiones": [
+     {
+      "comision": "BICAMERAL DE REFORMA DEL ESTADO Y DEL SEGUIMIENTO DE LAS PRIVATIZACIONES (LEY 23.696)",
+      "orden": "1",
+      "ingreso": "22-12-2026"
+     }
+    ],
+    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/502024/downloadPdf"
+   }
+  }
+ ],
+ "reingresos": [],
+ "bajas": [],
+ "correcciones": [],
+ "absorbidos": 0,
+ "anios_nuevos": [],
+ "total_antes": 3158,
+ "total_ahora": 3202
+}
