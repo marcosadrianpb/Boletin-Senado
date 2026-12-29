@@ -1,0 +1,62 @@
+{
+ "fecha": "2026-12-29",
+ "generado": "2026-12-29T15:10:10-03:00",
+ "linea_base": false,
+ "anios": [
+  2026
+ ],
+ "altas": [
+  {
+   "expediente": "379/26",
+   "tipo": "CE",
+   "origen": "PE",
+   "extracto": "JEFATURA DE GABINETE: REMITE NOTA POR LA CUAL SE ACOMPAÑA COPIA DE LA DECISIÓN ADMINISTRATIVA N° 31/26 QUE MODIFICO EL PRESUPUESTO DE LA ADMINISTRACIÓN PÚBLICA NACIONAL PARA EL EJERCICIO 2026, EN VIRTUD DE LO DISPUESTO EN EL ART. 37 DE LA LEY 24.156 - ADMINISTRACIÓN FINANCIERA Y DE LOS SISTEMA",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/379.26/PE/CE",
+    "fecha_mesa": "2026-12-29",
+    "dae": "Sin asignar",
+    "dae_tipo": null,
+    "autores": [],
+    "autores_id": [],
+    "comisiones": [
+     {
+      "comision": "DE PRESUPUESTO Y HACIENDA",
+      "orden": "1",
+      "ingreso": "29-12-2026"
+     },
+     {
+      "comision": "DE SUPERVISIÓN PARLAMENTARIA DE LA OFICINA DE PRESUPUESTO DEL CONGRESO (LEY 27.343) Solo para conocimiento : 2",
+      "orden": null,
+      "ingreso": "29-12-2026"
+     }
+    ],
+    "texto_pdf": null
+   }
+  },
+  {
+   "expediente": "378/26",
+   "tipo": "CE",
+   "origen": "PE",
+   "extracto": "JEFATURA DE GABINETE: REMITE NOTA QUE COMUNICA LA RESOLUCION N° 2/26 DEL MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO, Y DEL MINISTERIO DE SEGURIDAD DE LA NACION, QUE AUTORIZAN EL INGRESO AL TERRITORIO NACIONAL DE LOS BUQUES DE LA ARMADA PARAGUAYA P-01 \"CAP. CABRAL\", Y BUQUE",
+   "anio": 2026,
+   "ficha": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/378.26/PE/CE",
+    "fecha_mesa": "2026-12-29",
+    "dae": "Sin asignar",
+    "dae_tipo": null,
+    "autores": [],
+    "autores_id": [],
+    "comisiones": [],
+    "texto_pdf": null
+   }
+  }
+ ],
+ "reingresos": [],
+ "bajas": [],
+ "correcciones": [],
+ "absorbidos": 0,
+ "anios_nuevos": [],
+ "total_antes": 3202,
+ "total_ahora": 3204
+}
