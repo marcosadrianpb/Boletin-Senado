@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-29T15:10:10-03:00",
+ "actualizado": "2026-12-30T20:07:05-03:00",
  "anios": [
   2026
  ],
- "corridas": 96,
+ "corridas": 97,
  "creado": "2026-08-19T21:04:42-03:00",
  "expedientes": {
   "1/26|CD": {
@@ -21336,6 +21336,32 @@
    "vigente": true,
    "visto": "2026-08-25"
   },
+  "375/26|PE": {
+   "actualizado": "2026-12-30",
+   "anio": 2026,
+   "expediente": "375/26",
+   "extracto": "JEFATURA DE GABINETE: REMITE RESPUESTA Y DOCUMENTACIÓN SOLICITADA POR LA COMISIÓN BICAMERAL DE REFORMA DEL ESTADO Y SEGUIMIENTO DE LAS PRIVATIZACIONES - RESOLUCIÓN 1994/2026 - PRIVATIZACIÓN ENARSA (TMB SA Y TSM SA) -",
+   "ficha": {
+    "autores": [],
+    "autores_id": [],
+    "comisiones": [
+     {
+      "comision": "BICAMERAL DE REFORMA DEL ESTADO Y DEL SEGUIMIENTO DE LAS PRIVATIZACIONES (LEY 23.696)",
+      "ingreso": null,
+      "orden": "1"
+     }
+    ],
+    "dae": "Sin asignar",
+    "dae_tipo": null,
+    "fecha_mesa": "2026-12-23",
+    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/502119/downloadPdf",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/375.26/PE/RP"
+   },
+   "origen": "PE",
+   "tipo": "RP",
+   "vigente": true,
+   "visto": "2026-12-30"
+  },
   "375/26|S": {
    "actualizado": "2026-08-19",
    "anio": 2026,
@@ -21356,6 +21382,32 @@
    "vigente": true,
    "visto": "2026-08-25"
   },
+  "376/26|PE": {
+   "actualizado": "2026-12-30",
+   "anio": 2026,
+   "expediente": "376/26",
+   "extracto": "JEFATURA DE GABINETE: REMITE RESPUESTA SOBRE LA REMISIÓN DE LAS RESOLUCIONES NROS. 2174/2026 (LÍNEA GENERAL URQUIZA), 2175/2026 (LÍNEA GENERAL SAN MARTÍN) Y 2176/2026. (LÍNEA GENERAL BELGRANO). RESPECTO DE LA AUTORIZACIÓN DEL LLAMADO A SUBASTA PÚBLICA.",
+   "ficha": {
+    "autores": [],
+    "autores_id": [],
+    "comisiones": [
+     {
+      "comision": "BICAMERAL DE REFORMA DEL ESTADO Y DEL SEGUIMIENTO DE LAS PRIVATIZACIONES (LEY 23.696)",
+      "ingreso": null,
+      "orden": "1"
+     }
+    ],
+    "dae": "Sin asignar",
+    "dae_tipo": null,
+    "fecha_mesa": "2026-12-23",
+    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/502120/downloadPdf",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/376.26/PE/RP"
+   },
+   "origen": "PE",
+   "tipo": "RP",
+   "vigente": true,
+   "visto": "2026-12-30"
+  },
   "376/26|S": {
    "actualizado": "2026-08-19",
    "anio": 2026,
@@ -21375,6 +21427,32 @@
    "tipo": "CV",
    "vigente": true,
    "visto": "2026-08-19"
+  },
+  "377/26|PE": {
+   "actualizado": "2026-12-30",
+   "anio": 2026,
+   "expediente": "377/26",
+   "extracto": "JEFATURA DE GABINETE: REMITE RESPUESTA EN RELACIÓN CON LO DISPUESTO POR EL ART. 2° DE LA RESOLUCIÓN N° 2/2026, DE LA COMISIÓN BICAMERAL DE REFORMA DEL ESTADO Y SEGUIMIENTO DE LAS PRIVATIZACIONES, Y A LOS FINES DE PONER EN CONOCIMIENTO LA RESPUESTA ENVIADA POR EL MINISTERIO DE ECONOMÍA.",
+   "ficha": {
+    "autores": [],
+    "autores_id": [],
+    "comisiones": [
+     {
+      "comision": "BICAMERAL DE REFORMA DEL ESTADO Y DEL SEGUIMIENTO DE LAS PRIVATIZACIONES (LEY 23.696)",
+      "ingreso": null,
+      "orden": "1"
+     }
+    ],
+    "dae": "Sin asignar",
+    "dae_tipo": null,
+    "fecha_mesa": "2026-12-23",
+    "texto_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/502121/downloadPdf",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/377.26/PE/RP"
+   },
+   "origen": "PE",
+   "tipo": "RP",
+   "vigente": true,
+   "visto": "2026-12-30"
   },
   "377/26|S": {
    "actualizado": "2026-08-19",
@@ -21401,16 +21479,6 @@
    "anio": 2026,
    "expediente": "378/26",
    "extracto": "JEFATURA DE GABINETE: REMITE NOTA QUE COMUNICA LA RESOLUCION N° 2/26 DEL MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO, Y DEL MINISTERIO DE SEGURIDAD DE LA NACION, QUE AUTORIZAN EL INGRESO AL TERRITORIO NACIONAL DE LOS BUQUES DE LA ARMADA PARAGUAYA P-01 \"CAP. CABRAL\", Y BUQUE",
-   "ficha": {
-    "autores": [],
-    "autores_id": [],
-    "comisiones": [],
-    "dae": "Sin asignar",
-    "dae_tipo": null,
-    "fecha_mesa": "2026-12-29",
-    "texto_pdf": null,
-    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/378.26/PE/CE"
-   },
    "origen": "PE",
    "tipo": "CE",
    "vigente": true,
@@ -21441,27 +21509,6 @@
    "anio": 2026,
    "expediente": "379/26",
    "extracto": "JEFATURA DE GABINETE: REMITE NOTA POR LA CUAL SE ACOMPAÑA COPIA DE LA DECISIÓN ADMINISTRATIVA N° 31/26 QUE MODIFICO EL PRESUPUESTO DE LA ADMINISTRACIÓN PÚBLICA NACIONAL PARA EL EJERCICIO 2026, EN VIRTUD DE LO DISPUESTO EN EL ART. 37 DE LA LEY 24.156 - ADMINISTRACIÓN FINANCIERA Y DE LOS SISTEMA",
-   "ficha": {
-    "autores": [],
-    "autores_id": [],
-    "comisiones": [
-     {
-      "comision": "DE PRESUPUESTO Y HACIENDA",
-      "ingreso": "29-12-2026",
-      "orden": "1"
-     },
-     {
-      "comision": "DE SUPERVISIÓN PARLAMENTARIA DE LA OFICINA DE PRESUPUESTO DEL CONGRESO (LEY 27.343) Solo para conocimiento : 2",
-      "ingreso": "29-12-2026",
-      "orden": null
-     }
-    ],
-    "dae": "Sin asignar",
-    "dae_tipo": null,
-    "fecha_mesa": "2026-12-29",
-    "texto_pdf": null,
-    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/379.26/PE/CE"
-   },
    "origen": "PE",
    "tipo": "CE",
    "vigente": true,
@@ -26846,6 +26893,32 @@
    "tipo": "PD",
    "vigente": true,
    "visto": "2026-08-19"
+  },
+  "609/26|OV": {
+   "actualizado": "2026-12-30",
+   "anio": 2026,
+   "expediente": "609/26",
+   "extracto": "- AUDITORIA GENERAL DE LA NACION: COMUNICA RESOLUCION N° 239/26 QUE APRUEBA EL EXAMEN ESPECIAL, REALIZADO EN EL AMBITO DEL MINISTERIO DE ECONOMIA, SOBRE EL PROCESO DE PRIVATIZACION DE ALICURA HIDROELECTRICA S.A.; EL CHOCON HIDROELECTRICA ARGENTINA S.A.; CERROS COLORADOS HIDROELECTRICA ARGENTINA S.A",
+   "ficha": {
+    "autores": [],
+    "autores_id": [],
+    "comisiones": [
+     {
+      "comision": "BICAMERAL PERMANENTE MIXTA REVISORA DE CUENTAS",
+      "ingreso": "29-12-2026",
+      "orden": "1"
+     }
+    ],
+    "dae": "Sin asignar",
+    "dae_tipo": null,
+    "fecha_mesa": "2026-12-29",
+    "texto_pdf": null,
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/609.26/OV/CA"
+   },
+   "origen": "OV",
+   "tipo": "CA",
+   "vigente": true,
+   "visto": "2026-12-30"
   },
   "609/26|S": {
    "actualizado": "2026-08-19",
